@@ -1,0 +1,634 @@
+[Script Info]
+Title: 
+ScriptType: v4.00+
+WrapStyle: 0
+PlayResX: 1280
+PlayResY: 720
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,40,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+Style: stylecenter,Arial,20,&H00FFFFFF,&H00FFFFFF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1,0,2,20,20,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.54,0:00:04.59,Default,,0,0,0,,<style.center>[BRAN] Rhaenys.\NWe have much to discuss.</style.center>
+Dialogue: 1,0:00:04.92,0:00:06.38,Default,,0,0,0,,<style.center>I've nothing to say to you.</style.center>
+Dialogue: 1,0:00:06.47,0:00:08.30,Default,,0,0,0,,<style.center>I told you\Nto stay away from me.</style.center>
+Dialogue: 1,0:00:08.97,0:00:11.89,Default,,0,0,0,,<style.center>[BRAN] You're looking for\NYuke Feldio, are you not?</style.center>
+Dialogue: 1,0:00:11.97,0:00:14.89,Default,,0,0,0,,<style.center>I know of a way\Nyou can find your lost leader.</style.center>
+Dialogue: 1,0:00:15.39,0:00:17.06,Default,,0,0,0,,<style.center>Okay.\NExplain.</style.center>
+Dialogue: 1,0:00:17.39,0:00:18.73,Default,,0,0,0,,<style.center>[BRAN]\NDo you know of an artifact</style.center>
+Dialogue: 1,0:00:18.81,0:00:20.23,Default,,0,0,0,,<style.center>called the Seeker's Compass?</style.center>
+Dialogue: 1,0:00:20.56,0:00:21.61,Default,,0,0,0,,<style.center>[Rain gasps]</style.center>
+Dialogue: 1,0:00:21.69,0:00:23.69,Default,,0,0,0,,<style.center>Yes.\NIt's a magic compass</style.center>
+Dialogue: 1,0:00:23.77,0:00:25.44,Default,,0,0,0,,<style.center>capable of revealing\Nthe location</style.center>
+Dialogue: 1,0:00:25.53,0:00:27.03,Default,,0,0,0,,<style.center>of whatever\Nyou're searching for.</style.center>
+Dialogue: 1,0:00:27.11,0:00:28.45,Default,,0,0,0,,<style.center>Be that a hidden treasure,</style.center>
+Dialogue: 1,0:00:28.53,0:00:30.70,Default,,0,0,0,,<style.center>or someone\Nwho's suddenly gone missing.</style.center>
+Dialogue: 1,0:00:30.95,0:00:31.87,Default,,0,0,0,,<style.center>Anything.</style.center>
+Dialogue: 1,0:00:31.95,0:00:32.95,Default,,0,0,0,,<style.center>-[RAIN] Do you have one?\N-[Bran chuckles softly]</style.center>
+Dialogue: 1,0:00:33.41,0:00:34.41,Default,,0,0,0,,<style.center>I don't.</style.center>
+Dialogue: 1,0:00:34.83,0:00:37.54,Default,,0,0,0,,<style.center>Though I do have a good friend\Nwho I'm certain does.</style.center>
+Dialogue: 1,0:00:37.62,0:00:38.79,Default,,0,0,0,,<style.center>Tell me who it is!</style.center>
+Dialogue: 1,0:00:39.08,0:00:41.67,Default,,0,0,0,,<style.center>Is that how you ask for favors,\Nmy dear girl?</style.center>
+Dialogue: 1,0:00:44.71,0:00:46.59,Default,,0,0,0,,<style.center>Please tell me\Nwho your friend is.</style.center>
+Dialogue: 1,0:00:46.67,0:00:47.76,Default,,0,0,0,,<style.center>[BRAN]\NHmm.</style.center>
+Dialogue: 1,0:00:47.84,0:00:50.51,Default,,0,0,0,,<style.center>Prince Mastoma possesses\Nsuch an artifact.</style.center>
+Dialogue: 1,0:00:50.80,0:00:51.72,Default,,0,0,0,,<style.center>[gasps]</style.center>
+Dialogue: 1,0:00:51.80,0:00:54.01,Default,,0,0,0,,<style.center>He's a person\Nwho loves to negotiate.</style.center>
+Dialogue: 1,0:00:54.10,0:00:56.01,Default,,0,0,0,,<style.center>So long\Nas you don't offend him,</style.center>
+Dialogue: 1,0:00:56.10,0:00:59.14,Default,,0,0,0,,<style.center>he may lend you the compass,\Nunder certain terms.</style.center>
+Dialogue: 1,0:00:59.69,0:01:02.48,Default,,0,0,0,,<style.center>If you don't believe me,\Nthis is a waste of my time.</style.center>
+Dialogue: 1,0:01:02.56,0:01:04.06,Default,,0,0,0,,<style.center>I'll leave you to your search.</style.center>
+Dialogue: 1,0:01:04.15,0:01:05.57,Default,,0,0,0,,<style.center>-[Rain gasps]\N-[BRAN] Don't be surprised</style.center>
+Dialogue: 1,0:01:05.65,0:01:06.78,Default,,0,0,0,,<style.center>when the Adventurer's Guild</style.center>
+Dialogue: 1,0:01:06.86,0:01:08.78,Default,,0,0,0,,<style.center>find's Yuke's corpse\Nin a dungeon.</style.center>
+Dialogue: 1,0:01:09.70,0:01:10.82,Default,,0,0,0,,<style.center>[RAIN]\NAll right.</style.center>
+Dialogue: 1,0:01:10.90,0:01:11.91,Default,,0,0,0,,<style.center>I'll go to him.</style.center>
+Dialogue: 1,0:01:11.99,0:01:13.12,Default,,0,0,0,,<style.center>[Bran chuckles softly]</style.center>
+Dialogue: 1,0:01:13.49,0:01:15.70,Default,,0,0,0,,<style.center>The prince and I are\Nboth busy gentlemen.</style.center>
+Dialogue: 1,0:01:15.95,0:01:18.12,Default,,0,0,0,,<style.center>-We'll depart at once.\N-[RAIN] Right now?</style.center>
+Dialogue: 1,0:01:18.37,0:01:19.54,Default,,0,0,0,,<style.center>You'll find that nobles</style.center>
+Dialogue: 1,0:01:19.62,0:01:22.00,Default,,0,0,0,,<style.center>don't enjoy the luxury\Nof having time to spare.</style.center>
+Dialogue: 1,0:01:22.58,0:01:24.71,Default,,0,0,0,,<style.center>And don't forget,\Nthe prince is royalty.</style.center>
+Dialogue: 1,0:01:24.79,0:01:27.00,Default,,0,0,0,,<style.center>You'll follow his rules,\Nif you're smart.</style.center>
+Dialogue: 1,0:01:27.09,0:01:28.09,Default,,0,0,0,,<style.center>[RAIN]\NHmm.</style.center>
+Dialogue: 1,0:01:28.46,0:01:29.63,Default,,0,0,0,,<style.center>I understand.</style.center>
+Dialogue: 1,0:01:29.72,0:01:30.76,Default,,0,0,0,,<style.center>Let's go.</style.center>
+Dialogue: 1,0:01:31.13,0:01:33.80,Default,,0,0,0,,<style.center>I would hate for your friends\Nto be concerned about you.</style.center>
+Dialogue: 1,0:01:33.89,0:01:36.26,Default,,0,0,0,,<style.center>Why not write them\Na letter in the carriage?</style.center>
+Dialogue: 1,0:01:36.35,0:01:37.93,Default,,0,0,0,,<style.center>I'll make sure it gets to them.</style.center>
+Dialogue: 1,0:01:43.06,0:01:44.35,Default,,0,0,0,,<style.center>[BRAN]\NYuke Feldio.</style.center>
+Dialogue: 1,0:01:44.65,0:01:47.02,Default,,0,0,0,,<style.center>If you're lucky enough\Nto have your body found,</style.center>
+Dialogue: 1,0:01:47.11,0:01:48.90,Default,,0,0,0,,<style.center>I'll buy flowers\Nfor your grave.</style.center>
+Dialogue: 1,0:01:49.32,0:01:52.15,Default,,0,0,0,,<style.center>Using the money I make\Nfrom selling your woman.</style.center>
+Dialogue: 1,0:01:52.24,0:01:53.95,Default,,0,0,0,,<style.center>[Bran laughs]</style.center>
+Dialogue: 1,0:02:03.29,0:02:05.46,Default,,0,0,0,,<style.center>I LEFT MY A-RANK PARTY\NTO HELP MY FORMER</style.center>
+Dialogue: 1,0:02:05.54,0:02:09.92,Default,,0,0,0,,<style.center>STUDENTS REACH\NTHE DUNGEON DEPTHS</style.center>
+Dialogue: 1,0:03:25.71,0:03:30.71,Default,,0,0,0,,<style.center>EPISODE 16: RETURN FROM\NTHE TWILIGHT, AND...</style.center>
+Dialogue: 1,0:03:30.79,0:03:33.63,Default,,0,0,0,,<style.center>No matter how far we walk,\NI can't see a thing.</style.center>
+Dialogue: 1,0:03:34.05,0:03:36.01,Default,,0,0,0,,<style.center>The landscape here\Nis monotonous.</style.center>
+Dialogue: 1,0:03:36.09,0:03:37.97,Default,,0,0,0,,<style.center>Blank,\Nlike we're stuck in a void.</style.center>
+Dialogue: 1,0:03:38.22,0:03:40.35,Default,,0,0,0,,<style.center>For I all I know,\Nwe could be walking in place.</style.center>
+Dialogue: 1,0:03:40.76,0:03:41.89,Default,,0,0,0,,<style.center>Or falling.</style.center>
+Dialogue: 1,0:03:41.97,0:03:43.68,Default,,0,0,0,,<style.center>Are we even\Nmaking any progress?</style.center>
+Dialogue: 1,0:03:44.68,0:03:45.89,Default,,0,0,0,,<style.center>[RAIN]\NYu...</style.center>
+Dialogue: 1,0:03:45.98,0:03:46.98,Default,,0,0,0,,<style.center>[Yuke gasps]</style.center>
+Dialogue: 1,0:03:48.10,0:03:49.10,Default,,0,0,0,,<style.center>[exhales]</style.center>
+Dialogue: 1,0:03:49.48,0:03:51.77,Default,,0,0,0,,<style.center>[RAIN] [echoes]\NYuke, where are you?</style.center>
+Dialogue: 1,0:03:52.44,0:03:53.44,Default,,0,0,0,,<style.center>[YUKE]\NRain?</style.center>
+Dialogue: 1,0:03:53.69,0:03:56.65,Default,,0,0,0,,<style.center>♪</style.center>
+Dialogue: 1,0:03:58.16,0:03:59.16,Default,,0,0,0,,<style.center>What's that light?</style.center>
+Dialogue: 1,0:03:59.57,0:04:00.62,Default,,0,0,0,,<style.center>It's pretty.</style.center>
+Dialogue: 1,0:04:01.37,0:04:02.91,Default,,0,0,0,,<style.center>Must be the way out.</style.center>
+Dialogue: 1,0:04:02.99,0:04:03.99,Default,,0,0,0,,<style.center>How do you know that?</style.center>
+Dialogue: 1,0:04:04.37,0:04:05.50,Default,,0,0,0,,<style.center>I'm not positive.</style.center>
+Dialogue: 1,0:04:05.87,0:04:06.96,Default,,0,0,0,,<style.center>It's just a feeling.</style.center>
+Dialogue: 1,0:04:08.12,0:04:09.12,Default,,0,0,0,,<style.center>Shall we?</style.center>
+Dialogue: 1,0:04:09.63,0:04:10.63,Default,,0,0,0,,<style.center>[NIBERUNE]\NYeah.</style.center>
+Dialogue: 1,0:04:11.42,0:04:14.42,Default,,0,0,0,,<style.center>[footfall]</style.center>
+Dialogue: 1,0:04:15.30,0:04:16.30,Default,,0,0,0,,<style.center>[NIBERUNE]\NHm?</style.center>
+Dialogue: 1,0:04:16.59,0:04:18.59,Default,,0,0,0,,<style.center>Hold on to me tightly, 'kay?</style.center>
+Dialogue: 1,0:04:19.34,0:04:20.34,Default,,0,0,0,,<style.center>-[NIBERUNE] Mm-hmm.\N-[grunts]</style.center>
+Dialogue: 1,0:04:20.64,0:04:22.35,Default,,0,0,0,,<style.center>♪</style.center>
+Dialogue: 1,0:04:22.43,0:04:24.85,Default,,0,0,0,,<style.center>[footfall]</style.center>
+Dialogue: 1,0:04:26.81,0:04:28.39,Default,,0,0,0,,<style.center>[water gurgling]</style.center>
+Dialogue: 1,0:04:29.14,0:04:30.27,Default,,0,0,0,,<style.center>[gasps]</style.center>
+Dialogue: 1,0:04:35.23,0:04:38.24,Default,,0,0,0,,<style.center>♪</style.center>
+Dialogue: 1,0:04:40.57,0:04:43.53,Default,,0,0,0,,<style.center>[both panting]</style.center>
+Dialogue: 1,0:04:43.62,0:04:46.25,Default,,0,0,0,,<style.center>[water splashes]</style.center>
+Dialogue: 1,0:04:46.79,0:04:49.08,Default,,0,0,0,,<style.center>[both panting]</style.center>
+Dialogue: 1,0:04:49.37,0:04:51.29,Default,,0,0,0,,<style.center>We're out.\NAre you all right, Rune?</style.center>
+Dialogue: 1,0:04:51.38,0:04:53.21,Default,,0,0,0,,<style.center>I didn't expect to go swimming.</style.center>
+Dialogue: 1,0:04:55.96,0:04:58.97,Default,,0,0,0,,<style.center>[Niberune shivering]</style.center>
+Dialogue: 1,0:04:59.63,0:05:00.68,Default,,0,0,0,,<style.center>[sneezes]</style.center>
+Dialogue: 1,0:05:01.51,0:05:02.55,Default,,0,0,0,,<style.center>Uh.</style.center>
+Dialogue: 1,0:05:02.93,0:05:04.60,Default,,0,0,0,,<style.center>I'll get a fire going for us.</style.center>
+Dialogue: 1,0:05:04.97,0:05:06.97,Default,,0,0,0,,<style.center>[fire crackling]</style.center>
+Dialogue: 1,0:05:07.27,0:05:08.68,Default,,0,0,0,,<style.center>It's so warm.</style.center>
+Dialogue: 1,0:05:08.77,0:05:10.02,Default,,0,0,0,,<style.center>I feel like me again.</style.center>
+Dialogue: 1,0:05:10.44,0:05:12.23,Default,,0,0,0,,<style.center>Well, Rune.\NWe both faced the unknown</style.center>
+Dialogue: 1,0:05:12.31,0:05:14.36,Default,,0,0,0,,<style.center>and managed to make it\Nout alive in the end.</style.center>
+Dialogue: 1,0:05:14.69,0:05:16.23,Default,,0,0,0,,<style.center>When our clothes dry,\Nwe'll head home.</style.center>
+Dialogue: 1,0:05:16.78,0:05:18.49,Default,,0,0,0,,<style.center>[NIBERUNE]\NAny idea where we are?</style.center>
+Dialogue: 1,0:05:19.03,0:05:20.20,Default,,0,0,0,,<style.center>[YUKE]\NPossibly.</style.center>
+Dialogue: 1,0:05:20.28,0:05:21.66,Default,,0,0,0,,<style.center>I recognize that mountain.</style.center>
+Dialogue: 1,0:05:21.74,0:05:22.82,Default,,0,0,0,,<style.center>Given its location,</style.center>
+Dialogue: 1,0:05:22.91,0:05:25.58,Default,,0,0,0,,<style.center>this river should be the one\Nthat flows out of Lake Ryne.</style.center>
+Dialogue: 1,0:05:25.66,0:05:27.62,Default,,0,0,0,,<style.center>That would mean\NDuna isn't too far away.</style.center>
+Dialogue: 1,0:05:27.87,0:05:28.79,Default,,0,0,0,,<style.center>Once we find the road,</style.center>
+Dialogue: 1,0:05:28.87,0:05:30.79,Default,,0,0,0,,<style.center>we should be able\Nto flag down a carriage.</style.center>
+Dialogue: 1,0:05:31.12,0:05:32.08,Default,,0,0,0,,<style.center>Hmm.\NGreat!</style.center>
+Dialogue: 1,0:05:32.17,0:05:34.38,Default,,0,0,0,,<style.center>I can't wait to be back\Nwith the girls at the inn.</style.center>
+Dialogue: 1,0:05:34.46,0:05:35.50,Default,,0,0,0,,<style.center>Me neither.</style.center>
+Dialogue: 1,0:05:36.00,0:05:37.50,Default,,0,0,0,,<style.center>It'll be a welcome reunion.</style.center>
+Dialogue: 1,0:05:38.51,0:05:41.26,Default,,0,0,0,,<style.center>[sweeping]</style.center>
+Dialogue: 1,0:05:41.68,0:05:42.68,Default,,0,0,0,,<style.center>[gasps]</style.center>
+Dialogue: 1,0:05:42.97,0:05:43.97,Default,,0,0,0,,<style.center>Huh?</style.center>
+Dialogue: 1,0:05:44.05,0:05:46.18,Default,,0,0,0,,<style.center>♪</style.center>
+Dialogue: 1,0:05:46.47,0:05:49.02,Default,,0,0,0,,<style.center>Come quickly!\NSomething amazing has happened!</style.center>
+Dialogue: 1,0:05:49.10,0:05:50.60,Default,,0,0,0,,<style.center>Rune and Yuke are back!</style.center>
+Dialogue: 1,0:05:50.68,0:05:52.27,Default,,0,0,0,,<style.center>We finally made it.</style.center>
+Dialogue: 1,0:05:52.60,0:05:53.77,Default,,0,0,0,,<style.center>Way to hang in there.</style.center>
+Dialogue: 1,0:05:54.02,0:05:55.69,Default,,0,0,0,,<style.center>I'm so tired.</style.center>
+Dialogue: 1,0:05:55.77,0:05:57.98,Default,,0,0,0,,<style.center>You need a good night's sleep\Nin a warm bed.</style.center>
+Dialogue: 1,0:05:58.73,0:05:59.57,Default,,0,0,0,,<style.center>Huh?</style.center>
+Dialogue: 1,0:05:59.65,0:06:00.65,Default,,0,0,0,,<style.center>[both gasp]</style.center>
+Dialogue: 1,0:06:01.57,0:06:02.61,Default,,0,0,0,,<style.center>Hey, team.</style.center>
+Dialogue: 1,0:06:02.70,0:06:03.82,Default,,0,0,0,,<style.center>We finished the quest.</style.center>
+Dialogue: 1,0:06:03.91,0:06:05.07,Default,,0,0,0,,<style.center>[MARINA]\NYuke! Rune!</style.center>
+Dialogue: 1,0:06:05.16,0:06:06.62,Default,,0,0,0,,<style.center>-Whoa. Hey.\N-[SILK] Thank goodness!</style.center>
+Dialogue: 1,0:06:07.37,0:06:08.70,Default,,0,0,0,,<style.center>That's too tight!</style.center>
+Dialogue: 1,0:06:09.33,0:06:10.20,Default,,0,0,0,,<style.center>[MARINA]\NOops. Sorry!</style.center>
+Dialogue: 1,0:06:10.29,0:06:11.62,Default,,0,0,0,,<style.center>Thank goodness you're safe.</style.center>
+Dialogue: 1,0:06:11.71,0:06:13.46,Default,,0,0,0,,<style.center>We were worried\Nsomething happened!</style.center>
+Dialogue: 1,0:06:13.71,0:06:15.67,Default,,0,0,0,,<style.center>We're okay.\NAnd thank you.</style.center>
+Dialogue: 1,0:06:15.96,0:06:18.67,Default,,0,0,0,,<style.center>But aren't you overreacting?\NWe weren't gone that long.</style.center>
+Dialogue: 1,0:06:18.75,0:06:20.13,Default,,0,0,0,,<style.center>[MARINA]\NWhat are you talking about?</style.center>
+Dialogue: 1,0:06:20.21,0:06:21.63,Default,,0,0,0,,<style.center>You've been missing\Ntwo whole weeks!</style.center>
+Dialogue: 1,0:06:21.72,0:06:22.55,Default,,0,0,0,,<style.center>Huh?</style.center>
+Dialogue: 1,0:06:22.63,0:06:23.76,Default,,0,0,0,,<style.center>It was awful.</style.center>
+Dialogue: 1,0:06:23.84,0:06:25.43,Default,,0,0,0,,<style.center>We were afraid\Nyou two were dead.</style.center>
+Dialogue: 1,0:06:25.76,0:06:27.10,Default,,0,0,0,,<style.center>That much time passed?</style.center>
+Dialogue: 1,0:06:27.18,0:06:28.26,Default,,0,0,0,,<style.center>[NIBERUNE]\NHuh?</style.center>
+Dialogue: 1,0:06:28.35,0:06:29.39,Default,,0,0,0,,<style.center>It's the truth.</style.center>
+Dialogue: 1,0:06:29.47,0:06:31.14,Default,,0,0,0,,<style.center>They were all\Nworried sick about you.</style.center>
+Dialogue: 1,0:06:31.23,0:06:32.64,Default,,0,0,0,,<style.center>I don't think\Nany of them have slept</style.center>
+Dialogue: 1,0:06:32.73,0:06:34.19,Default,,0,0,0,,<style.center>more than a wink\Nsince they returned.</style.center>
+Dialogue: 1,0:06:34.27,0:06:35.23,Default,,0,0,0,,<style.center>[Yuke gasps]</style.center>
+Dialogue: 1,0:06:35.31,0:06:36.61,Default,,0,0,0,,<style.center>I thought\Nwe'd been trying to get out</style.center>
+Dialogue: 1,0:06:36.69,0:06:38.23,Default,,0,0,0,,<style.center>for half a day at most.</style.center>
+Dialogue: 1,0:06:38.32,0:06:39.36,Default,,0,0,0,,<style.center>[NIBERUNE]\NMm-hmm.</style.center>
+Dialogue: 1,0:06:39.44,0:06:40.48,Default,,0,0,0,,<style.center>What's going on?</style.center>
+Dialogue: 1,0:06:40.73,0:06:41.86,Default,,0,0,0,,<style.center>How long?</style.center>
+Dialogue: 1,0:06:41.94,0:06:43.20,Default,,0,0,0,,<style.center>You've got to be kidding!</style.center>
+Dialogue: 1,0:06:43.28,0:06:45.28,Default,,0,0,0,,<style.center>I guess time itself\Nmust've been distorted</style.center>
+Dialogue: 1,0:06:45.36,0:06:46.82,Default,,0,0,0,,<style.center>in Achromatic Darkness?</style.center>
+Dialogue: 1,0:06:47.20,0:06:48.20,Default,,0,0,0,,<style.center>That makes sense.</style.center>
+Dialogue: 1,0:06:48.62,0:06:50.20,Default,,0,0,0,,<style.center>After all,\NSimon crossed hundreds</style.center>
+Dialogue: 1,0:06:50.29,0:06:52.79,Default,,0,0,0,,<style.center>or even thousands of years\Nto get to Glad Shi-im.</style.center>
+Dialogue: 1,0:06:52.87,0:06:54.46,Default,,0,0,0,,<style.center>Which means,\Nmillennia might have</style.center>
+Dialogue: 1,0:06:54.54,0:06:56.29,Default,,0,0,0,,<style.center>flown by\Njust as easily for him.</style.center>
+Dialogue: 1,0:06:56.38,0:06:57.46,Default,,0,0,0,,<style.center>Crazy!</style.center>
+Dialogue: 1,0:06:57.54,0:06:58.71,Default,,0,0,0,,<style.center>Please forgive me.</style.center>
+Dialogue: 1,0:07:00.21,0:07:01.88,Default,,0,0,0,,<style.center>[crying]</style.center>
+Dialogue: 1,0:07:02.13,0:07:04.09,Default,,0,0,0,,<style.center>I was...so scared.</style.center>
+Dialogue: 1,0:07:04.59,0:07:06.72,Default,,0,0,0,,<style.center>But now, you're back\Nwhere you belong.</style.center>
+Dialogue: 1,0:07:07.64,0:07:09.39,Default,,0,0,0,,<style.center>[chuckles softly]\NI'm sorry.</style.center>
+Dialogue: 1,0:07:09.47,0:07:10.76,Default,,0,0,0,,<style.center>I shouldn't have\Nmade you worry.</style.center>
+Dialogue: 1,0:07:11.97,0:07:13.64,Default,,0,0,0,,<style.center>You weren't afraid,\Nwere you, Rune?</style.center>
+Dialogue: 1,0:07:13.73,0:07:14.81,Default,,0,0,0,,<style.center>No, of course not.</style.center>
+Dialogue: 1,0:07:15.14,0:07:17.15,Default,,0,0,0,,<style.center>I knew that\NYuke would take care of me.</style.center>
+Dialogue: 1,0:07:17.48,0:07:18.56,Default,,0,0,0,,<style.center>I'm glad he did.</style.center>
+Dialogue: 1,0:07:19.23,0:07:21.28,Default,,0,0,0,,<style.center>Thanks, Fina.\NFor looking out for them.</style.center>
+Dialogue: 1,0:07:21.69,0:07:22.78,Default,,0,0,0,,<style.center>[FINA]\NMy pleasure.</style.center>
+Dialogue: 1,0:07:23.24,0:07:24.24,Default,,0,0,0,,<style.center>So, uh...</style.center>
+Dialogue: 1,0:07:24.53,0:07:25.78,Default,,0,0,0,,<style.center>Where are Rain and Nene?</style.center>
+Dialogue: 1,0:07:26.15,0:07:27.03,Default,,0,0,0,,<style.center>[both gasp]</style.center>
+Dialogue: 1,0:07:27.11,0:07:29.07,Default,,0,0,0,,<style.center>[MARINA]\NRune, you must be exhausted.</style.center>
+Dialogue: 1,0:07:29.16,0:07:30.16,Default,,0,0,0,,<style.center>Come inside.</style.center>
+Dialogue: 1,0:07:30.70,0:07:31.58,Default,,0,0,0,,<style.center>[NIBERUNE]\NMm-hmm.</style.center>
+Dialogue: 1,0:07:31.66,0:07:34.08,Default,,0,0,0,,<style.center>I'll put some yummy snacks\Ntogether for you.</style.center>
+Dialogue: 1,0:07:34.16,0:07:36.08,Default,,0,0,0,,<style.center>[MARINA] I know!\NWe should make pancakes!</style.center>
+Dialogue: 1,0:07:36.16,0:07:37.00,Default,,0,0,0,,<style.center>[chuckles]</style.center>
+Dialogue: 1,0:07:37.08,0:07:38.13,Default,,0,0,0,,<style.center>[NIBERUNE]\NYay!</style.center>
+Dialogue: 1,0:07:38.21,0:07:40.00,Default,,0,0,0,,<style.center>-What are you not telling me?\N-With lots of extra syrup.</style.center>
+Dialogue: 1,0:07:40.09,0:07:40.96,Default,,0,0,0,,<style.center>It's Rain.</style.center>
+Dialogue: 1,0:07:41.04,0:07:43.09,Default,,0,0,0,,<style.center>She hasn't been around\Nfor the last two days.</style.center>
+Dialogue: 1,0:07:43.17,0:07:44.30,Default,,0,0,0,,<style.center>[Yuke gasps]</style.center>
+Dialogue: 1,0:07:44.38,0:07:47.01,Default,,0,0,0,,<style.center>[SILK] We received this letter\Nshortly before you returned.</style.center>
+Dialogue: 1,0:07:47.97,0:07:49.26,Default,,0,0,0,,<style.center>This is her handwriting.</style.center>
+Dialogue: 1,0:07:49.80,0:07:52.35,Default,,0,0,0,,<style.center>"I think I've figured out a way\Nto find where Yuke is.</style.center>
+Dialogue: 1,0:07:52.81,0:07:54.06,Default,,0,0,0,,<style.center>I'll be gone for a while.</style.center>
+Dialogue: 1,0:07:54.52,0:07:55.73,Default,,0,0,0,,<style.center>Don't worry about me."</style.center>
+Dialogue: 1,0:07:56.27,0:07:57.73,Default,,0,0,0,,<style.center>Who delivered this?</style.center>
+Dialogue: 1,0:07:57.81,0:07:58.69,Default,,0,0,0,,<style.center>The messenger claimed</style.center>
+Dialogue: 1,0:07:58.77,0:08:00.36,Default,,0,0,0,,<style.center>they'd been sent\Nby Bran Crowder.</style.center>
+Dialogue: 1,0:08:00.77,0:08:02.11,Default,,0,0,0,,<style.center>The man from the street?</style.center>
+Dialogue: 1,0:08:02.19,0:08:03.82,Default,,0,0,0,,<style.center>They said\NRain won't be coming back.</style.center>
+Dialogue: 1,0:08:04.15,0:08:05.74,Default,,0,0,0,,<style.center>If we want to see her again,</style.center>
+Dialogue: 1,0:08:05.82,0:08:08.57,Default,,0,0,0,,<style.center>we'll have to visit her at\NMastoma's mansion in Duna.</style.center>
+Dialogue: 1,0:08:08.99,0:08:11.03,Default,,0,0,0,,<style.center>We have no idea\Nwhat we're supposed to do.</style.center>
+Dialogue: 1,0:08:12.03,0:08:14.20,Default,,0,0,0,,<style.center>[YUKE] It's obvious you've been\Nworking incredibly hard</style.center>
+Dialogue: 1,0:08:14.29,0:08:15.37,Default,,0,0,0,,<style.center>while I was away.</style.center>
+Dialogue: 1,0:08:15.66,0:08:16.79,Default,,0,0,0,,<style.center>Thank you.</style.center>
+Dialogue: 1,0:08:16.87,0:08:19.17,Default,,0,0,0,,<style.center>Now I can take the reins\Nas Clover's leader.</style.center>
+Dialogue: 1,0:08:19.25,0:08:20.38,Default,,0,0,0,,<style.center>This will work out.</style.center>
+Dialogue: 1,0:08:20.46,0:08:21.54,Default,,0,0,0,,<style.center>-Mr. Feldio.\N-[wind whooshing]</style.center>
+Dialogue: 1,0:08:22.00,0:08:24.42,Default,,0,0,0,,<style.center>I'm going to bring Rain\Nback where she belongs.</style.center>
+Dialogue: 1,0:08:24.51,0:08:26.67,Default,,0,0,0,,<style.center>Right away?\NYou must be tired.</style.center>
+Dialogue: 1,0:08:26.76,0:08:28.47,Default,,0,0,0,,<style.center>Wouldn't it be wise\Nto rest first?</style.center>
+Dialogue: 1,0:08:28.72,0:08:30.80,Default,,0,0,0,,<style.center>There'll be time for that\Nwhen she's returned to us.</style.center>
+Dialogue: 1,0:08:31.05,0:08:32.80,Default,,0,0,0,,<style.center>I expect\NI'll sleep plenty then.</style.center>
+Dialogue: 1,0:08:33.51,0:08:34.35,Default,,0,0,0,,<style.center>Okay.</style.center>
+Dialogue: 1,0:08:34.43,0:08:35.68,Default,,0,0,0,,<style.center>Nene headed to the mansion</style.center>
+Dialogue: 1,0:08:35.77,0:08:37.39,Default,,0,0,0,,<style.center>a little earlier\Nto scout the area.</style.center>
+Dialogue: 1,0:08:37.77,0:08:39.14,Default,,0,0,0,,<style.center>You can join up with her there.</style.center>
+Dialogue: 1,0:08:39.77,0:08:42.61,Default,,0,0,0,,<style.center>Great. All of Clover\Nwill be reunited soon.</style.center>
+Dialogue: 1,0:08:43.61,0:08:44.78,Default,,0,0,0,,<style.center>I'll be back!</style.center>
+Dialogue: 1,0:08:44.86,0:08:47.15,Default,,0,0,0,,<style.center>Please, Sir.\NBe careful.</style.center>
+Dialogue: 1,0:08:48.32,0:08:51.24,Default,,0,0,0,,<style.center>[indistinct chatter]</style.center>
+Dialogue: 1,0:08:51.32,0:08:52.37,Default,,0,0,0,,<style.center>[exhales]\NHuh?</style.center>
+Dialogue: 1,0:08:52.45,0:08:54.91,Default,,0,0,0,,<style.center>If you're planning to break in,\NI can back you up!</style.center>
+Dialogue: 1,0:08:55.24,0:08:57.16,Default,,0,0,0,,<style.center>-[YUKE] Nene!\N-I haven't seen you in so long</style.center>
+Dialogue: 1,0:08:57.25,0:08:59.62,Default,,0,0,0,,<style.center>that I wanna jump on ya\Nand make sure you're real!</style.center>
+Dialogue: 1,0:08:59.71,0:09:02.13,Default,,0,0,0,,<style.center>But I'll save that for\Nwhen we have Nene time.</style.center>
+Dialogue: 1,0:09:02.21,0:09:03.21,Default,,0,0,0,,<style.center>Sounds good.</style.center>
+Dialogue: 1,0:09:03.54,0:09:05.55,Default,,0,0,0,,<style.center>Hey, I just said\NI'd hold off for now</style.center>
+Dialogue: 1,0:09:05.63,0:09:07.55,Default,,0,0,0,,<style.center>but you're making that\Nreally hard to do.</style.center>
+Dialogue: 1,0:09:07.63,0:09:08.67,Default,,0,0,0,,<style.center>[exhales sharply]\NMy bad.</style.center>
+Dialogue: 1,0:09:09.09,0:09:10.51,Default,,0,0,0,,<style.center>Where's our best opening?</style.center>
+Dialogue: 1,0:09:10.59,0:09:12.72,Default,,0,0,0,,<style.center>The entire place\Nis well-guarded.</style.center>
+Dialogue: 1,0:09:12.80,0:09:13.85,Default,,0,0,0,,<style.center>In that case,</style.center>
+Dialogue: 1,0:09:13.93,0:09:15.14,Default,,0,0,0,,<style.center>we'll walk through\Nthe front door.</style.center>
+Dialogue: 1,0:09:15.22,0:09:16.35,Default,,0,0,0,,<style.center>[NENE]\NHm.</style.center>
+Dialogue: 1,0:09:17.52,0:09:18.52,Default,,0,0,0,,<style.center>[ALL]\NHm?</style.center>
+Dialogue: 1,0:09:19.39,0:09:20.48,Default,,0,0,0,,<style.center>[GUARD 1]\NYuke Feldio?</style.center>
+Dialogue: 1,0:09:21.02,0:09:22.10,Default,,0,0,0,,<style.center>-Hm.\N-[Yuke gasps]</style.center>
+Dialogue: 1,0:09:22.19,0:09:23.27,Default,,0,0,0,,<style.center>You're allowed in.</style.center>
+Dialogue: 1,0:09:23.36,0:09:24.98,Default,,0,0,0,,<style.center>Go on ahead.\NOnly you.</style.center>
+Dialogue: 1,0:09:25.27,0:09:26.28,Default,,0,0,0,,<style.center>-Huh?\N-Huh?</style.center>
+Dialogue: 1,0:09:26.36,0:09:27.99,Default,,0,0,0,,<style.center>Sorry,\Nbut you'll have to wait here.</style.center>
+Dialogue: 1,0:09:28.61,0:09:29.61,Default,,0,0,0,,<style.center>It'll be okay.</style.center>
+Dialogue: 1,0:09:29.99,0:09:30.99,Default,,0,0,0,,<style.center>I'll be back.</style.center>
+Dialogue: 1,0:09:31.07,0:09:32.57,Default,,0,0,0,,<style.center>You stay safe in there!</style.center>
+Dialogue: 1,0:09:33.12,0:09:34.83,Default,,0,0,0,,<style.center>[footsteps receding]</style.center>
+Dialogue: 1,0:09:39.96,0:09:42.96,Default,,0,0,0,,<style.center>[speaking foreign language]</style.center>
+Dialogue: 1,0:09:46.13,0:09:47.55,Default,,0,0,0,,<style.center>You're taking too long.</style.center>
+Dialogue: 1,0:09:47.63,0:09:49.01,Default,,0,0,0,,<style.center>Just speak Welmelian.</style.center>
+Dialogue: 1,0:09:49.09,0:09:50.09,Default,,0,0,0,,<style.center>[breathes sharply]</style.center>
+Dialogue: 1,0:09:50.72,0:09:52.38,Default,,0,0,0,,<style.center>Why have you come to my home?</style.center>
+Dialogue: 1,0:09:52.47,0:09:53.55,Default,,0,0,0,,<style.center>What are you after?</style.center>
+Dialogue: 1,0:09:54.51,0:09:56.60,Default,,0,0,0,,<style.center>I'm taking Rain back to Clover.</style.center>
+Dialogue: 1,0:09:56.68,0:09:58.10,Default,,0,0,0,,<style.center>I fear you've disrespected</style.center>
+Dialogue: 1,0:09:58.18,0:10:00.02,Default,,0,0,0,,<style.center>the Second Prince\Nof Salmutaria.</style.center>
+Dialogue: 1,0:10:00.27,0:10:02.81,Default,,0,0,0,,<style.center>You make it sound as though\NI've stolen something from you.</style.center>
+Dialogue: 1,0:10:03.19,0:10:04.19,Default,,0,0,0,,<style.center>But, Your Highness.</style.center>
+Dialogue: 1,0:10:04.27,0:10:05.40,Default,,0,0,0,,<style.center>You did take Rain.</style.center>
+Dialogue: 1,0:10:05.48,0:10:06.69,Default,,0,0,0,,<style.center>Don't be so arrogant,</style.center>
+Dialogue: 1,0:10:06.77,0:10:08.90,Default,,0,0,0,,<style.center>that woman came to me\Nof her own accord.</style.center>
+Dialogue: 1,0:10:10.78,0:10:12.32,Default,,0,0,0,,<style.center>-[RAIN] Yuke?\N-Uh?</style.center>
+Dialogue: 1,0:10:13.07,0:10:14.07,Default,,0,0,0,,<style.center>[gasps]</style.center>
+Dialogue: 1,0:10:14.70,0:10:15.70,Default,,0,0,0,,<style.center>Rain?</style.center>
+Dialogue: 1,0:10:16.16,0:10:17.24,Default,,0,0,0,,<style.center>It is you!</style.center>
+Dialogue: 1,0:10:17.58,0:10:19.20,Default,,0,0,0,,<style.center>-Go on.\N-[Yuke gasps]</style.center>
+Dialogue: 1,0:10:19.29,0:10:20.29,Default,,0,0,0,,<style.center>[whimpering]</style.center>
+Dialogue: 1,0:10:20.37,0:10:21.37,Default,,0,0,0,,<style.center>[RAIN]\NYuke!</style.center>
+Dialogue: 1,0:10:21.66,0:10:23.54,Default,,0,0,0,,<style.center>You're really here!</style.center>
+Dialogue: 1,0:10:23.79,0:10:25.13,Default,,0,0,0,,<style.center>[crying]</style.center>
+Dialogue: 1,0:10:25.21,0:10:26.54,Default,,0,0,0,,<style.center>[YUKE]\NI came for you, Rain.</style.center>
+Dialogue: 1,0:10:27.42,0:10:28.42,Default,,0,0,0,,<style.center>[MASTOMA]\NRhaenys.</style.center>
+Dialogue: 1,0:10:28.50,0:10:29.55,Default,,0,0,0,,<style.center>Hm?</style.center>
+Dialogue: 1,0:10:29.63,0:10:31.38,Default,,0,0,0,,<style.center>It seems you've won our bet.</style.center>
+Dialogue: 1,0:10:31.47,0:10:33.05,Default,,0,0,0,,<style.center>What an intrepid soul.</style.center>
+Dialogue: 1,0:10:33.13,0:10:35.30,Default,,0,0,0,,<style.center>I regret I'm not able\Nto make you mine.</style.center>
+Dialogue: 1,0:10:35.55,0:10:36.68,Default,,0,0,0,,<style.center>[Mastoma chuckles]</style.center>
+Dialogue: 1,0:10:36.76,0:10:37.76,Default,,0,0,0,,<style.center>A bet?</style.center>
+Dialogue: 1,0:10:38.22,0:10:39.60,Default,,0,0,0,,<style.center>T'was a bold wager.</style.center>
+Dialogue: 1,0:10:39.68,0:10:41.52,Default,,0,0,0,,<style.center>She put her life\Nand freedom on the line</style.center>
+Dialogue: 1,0:10:41.60,0:10:42.85,Default,,0,0,0,,<style.center>in order to challenge me.</style.center>
+Dialogue: 1,0:10:43.39,0:10:45.15,Default,,0,0,0,,<style.center>The terms were\Nif you ended up dead,</style.center>
+Dialogue: 1,0:10:45.23,0:10:46.27,Default,,0,0,0,,<style.center>she would be my wife.</style.center>
+Dialogue: 1,0:10:46.52,0:10:47.94,Default,,0,0,0,,<style.center>-Right?\N-Rain!</style.center>
+Dialogue: 1,0:10:48.02,0:10:49.15,Default,,0,0,0,,<style.center>How could you do that?</style.center>
+Dialogue: 1,0:10:49.23,0:10:51.65,Default,,0,0,0,,<style.center>Because I was positive\Nyou would be okay!</style.center>
+Dialogue: 1,0:10:51.74,0:10:53.49,Default,,0,0,0,,<style.center>So long\Nas her husband is alive,</style.center>
+Dialogue: 1,0:10:53.57,0:10:55.86,Default,,0,0,0,,<style.center>I can't take her\Nif it's what I desire.</style.center>
+Dialogue: 1,0:10:56.53,0:10:58.49,Default,,0,0,0,,<style.center>That was a dirty trick\Nyou devised.</style.center>
+Dialogue: 1,0:10:58.58,0:10:59.83,Default,,0,0,0,,<style.center>Sneaky Warlock.</style.center>
+Dialogue: 1,0:11:00.08,0:11:01.08,Default,,0,0,0,,<style.center>I heard that ownership</style.center>
+Dialogue: 1,0:11:01.16,0:11:03.71,Default,,0,0,0,,<style.center>and marriage were important\Nto the Salmutarians.</style.center>
+Dialogue: 1,0:11:04.25,0:11:05.92,Default,,0,0,0,,<style.center>[chuckles]\NAren't you clever?</style.center>
+Dialogue: 1,0:11:06.58,0:11:07.79,Default,,0,0,0,,<style.center>[BRAN]\NWhat do your men mean</style.center>
+Dialogue: 1,0:11:07.88,0:11:09.50,Default,,0,0,0,,<style.center>you won't be paying my fees?</style.center>
+Dialogue: 1,0:11:09.59,0:11:11.17,Default,,0,0,0,,<style.center>No.\NIt can't be.</style.center>
+Dialogue: 1,0:11:11.42,0:11:12.46,Default,,0,0,0,,<style.center>Yuke Feldio?</style.center>
+Dialogue: 1,0:11:12.55,0:11:13.88,Default,,0,0,0,,<style.center>You're supposed to be dead!</style.center>
+Dialogue: 1,0:11:14.13,0:11:16.93,Default,,0,0,0,,<style.center>I'm very much alive and well,\Nunfortunately for you.</style.center>
+Dialogue: 1,0:11:17.01,0:11:18.39,Default,,0,0,0,,<style.center>Now then, Bran.</style.center>
+Dialogue: 1,0:11:18.93,0:11:20.06,Default,,0,0,0,,<style.center>You have deceived me.</style.center>
+Dialogue: 1,0:11:20.60,0:11:22.27,Default,,0,0,0,,<style.center>I swear I didn't,\NYour Highness.</style.center>
+Dialogue: 1,0:11:22.35,0:11:24.77,Default,,0,0,0,,<style.center>My dear Rhaenys\Nis the legal property</style.center>
+Dialogue: 1,0:11:24.85,0:11:26.31,Default,,0,0,0,,<style.center>of the man standing beside her.</style.center>
+Dialogue: 1,0:11:26.40,0:11:28.48,Default,,0,0,0,,<style.center>[BRAN]\NNo, no, that's ridiculous!</style.center>
+Dialogue: 1,0:11:28.56,0:11:29.65,Default,,0,0,0,,<style.center>[MASTOMA]\NI didn't believe her claim,</style.center>
+Dialogue: 1,0:11:29.73,0:11:31.19,Default,,0,0,0,,<style.center>so I looked into it myself.</style.center>
+Dialogue: 1,0:11:31.44,0:11:33.36,Default,,0,0,0,,<style.center>It turns out\Nthere are public records</style.center>
+Dialogue: 1,0:11:33.44,0:11:35.78,Default,,0,0,0,,<style.center>identifying him\Nas her husband and owner.</style.center>
+Dialogue: 1,0:11:36.11,0:11:37.11,Default,,0,0,0,,<style.center>[BRAN]\NUgh!</style.center>
+Dialogue: 1,0:11:37.20,0:11:39.20,Default,,0,0,0,,<style.center>That's right, I belong to Yuke.</style.center>
+Dialogue: 1,0:11:39.28,0:11:40.66,Default,,0,0,0,,<style.center>And if that weren't enough,</style.center>
+Dialogue: 1,0:11:40.95,0:11:42.95,Default,,0,0,0,,<style.center>He is currently\Nan A-rank adventurer</style.center>
+Dialogue: 1,0:11:43.04,0:11:44.08,Default,,0,0,0,,<style.center>in Welmelia.</style.center>
+Dialogue: 1,0:11:44.33,0:11:46.67,Default,,0,0,0,,<style.center>One who's been\Ngiven the title of hero.</style.center>
+Dialogue: 1,0:11:46.75,0:11:48.71,Default,,0,0,0,,<style.center>No.\NThat can't be right.</style.center>
+Dialogue: 1,0:11:48.79,0:11:50.09,Default,,0,0,0,,<style.center>You know what that means.</style.center>
+Dialogue: 1,0:11:50.17,0:11:52.59,Default,,0,0,0,,<style.center>This gentleman is in fact\Nthe personal vassal</style.center>
+Dialogue: 1,0:11:52.67,0:11:55.17,Default,,0,0,0,,<style.center>of King Vincent the Fifth,\Nruler of Welmelia.</style.center>
+Dialogue: 1,0:11:55.26,0:11:56.09,Default,,0,0,0,,<style.center>[BRAN]\NHuh?</style.center>
+Dialogue: 1,0:11:56.18,0:11:57.26,Default,,0,0,0,,<style.center>You falsely declared</style.center>
+Dialogue: 1,0:11:57.34,0:11:59.51,Default,,0,0,0,,<style.center>property of Welmelia's king\Nas your own,</style.center>
+Dialogue: 1,0:11:59.60,0:12:02.51,Default,,0,0,0,,<style.center>then attempted to sell it\Nillegally to another nation.</style.center>
+Dialogue: 1,0:12:03.18,0:12:04.27,Default,,0,0,0,,<style.center>[growls]</style.center>
+Dialogue: 1,0:12:04.35,0:12:06.52,Default,,0,0,0,,<style.center>You're guilty\Nof humiliating me, Bran.</style.center>
+Dialogue: 1,0:12:06.81,0:12:08.06,Default,,0,0,0,,<style.center>And you'll pay dearly.</style.center>
+Dialogue: 1,0:12:08.52,0:12:10.56,Default,,0,0,0,,<style.center>[groans]</style.center>
+Dialogue: 1,0:12:10.65,0:12:12.69,Default,,0,0,0,,<style.center>Torture him,\Nthen throw him on the street.</style.center>
+Dialogue: 1,0:12:12.94,0:12:14.57,Default,,0,0,0,,<style.center>I have no use for this trash.</style.center>
+Dialogue: 1,0:12:14.65,0:12:15.65,Default,,0,0,0,,<style.center>-[GUARD 2] Sir!\N-[GUARD 3] Sir!</style.center>
+Dialogue: 1,0:12:15.74,0:12:16.74,Default,,0,0,0,,<style.center>[groans]</style.center>
+Dialogue: 1,0:12:16.82,0:12:18.70,Default,,0,0,0,,<style.center>[BRAN] Your Highness!\NI had no idea!</style.center>
+Dialogue: 1,0:12:18.78,0:12:19.82,Default,,0,0,0,,<style.center>It was a mistake.</style.center>
+Dialogue: 1,0:12:19.91,0:12:21.37,Default,,0,0,0,,<style.center>Please, show some mercy!</style.center>
+Dialogue: 1,0:12:21.45,0:12:22.62,Default,,0,0,0,,<style.center>[Bran screams]</style.center>
+Dialogue: 1,0:12:22.70,0:12:23.70,Default,,0,0,0,,<style.center>I beg you!\NSpare me!</style.center>
+Dialogue: 1,0:12:23.79,0:12:26.25,Default,,0,0,0,,<style.center>[MASTOMA] As a member\Nof Salmutaria's royal line,</style.center>
+Dialogue: 1,0:12:26.33,0:12:27.62,Default,,0,0,0,,<style.center>I cannot bow to you.</style.center>
+Dialogue: 1,0:12:27.87,0:12:28.87,Default,,0,0,0,,<style.center>That being said.</style.center>
+Dialogue: 1,0:12:29.12,0:12:30.21,Default,,0,0,0,,<style.center>I apologize.</style.center>
+Dialogue: 1,0:12:30.50,0:12:31.75,Default,,0,0,0,,<style.center>Thank you.\NAnd...</style.center>
+Dialogue: 1,0:12:32.42,0:12:34.42,Default,,0,0,0,,<style.center>I appreciate\Nyou returning Rain to me.</style.center>
+Dialogue: 1,0:12:34.84,0:12:35.84,Default,,0,0,0,,<style.center>Your Highness.</style.center>
+Dialogue: 1,0:12:36.09,0:12:37.09,Default,,0,0,0,,<style.center>[chuckles softly]</style.center>
+Dialogue: 1,0:12:37.17,0:12:38.93,Default,,0,0,0,,<style.center>You've been blessed\Nwith a good husband.</style.center>
+Dialogue: 1,0:12:39.30,0:12:40.68,Default,,0,0,0,,<style.center>-Rhaenys.\N-Mm-hmm.</style.center>
+Dialogue: 1,0:12:41.60,0:12:43.64,Default,,0,0,0,,<style.center>I'm still faced\Nwith the same dilemma.</style.center>
+Dialogue: 1,0:12:44.01,0:12:45.85,Default,,0,0,0,,<style.center>-[YUKE] Dilemma?\N-Explain it.</style.center>
+Dialogue: 1,0:12:46.18,0:12:48.56,Default,,0,0,0,,<style.center>I bet Yuke would be happy\Nto help you, Your Highness.</style.center>
+Dialogue: 1,0:12:48.64,0:12:49.65,Default,,0,0,0,,<style.center>Huh?</style.center>
+Dialogue: 1,0:12:49.98,0:12:51.06,Default,,0,0,0,,<style.center>It's simple.</style.center>
+Dialogue: 1,0:12:51.15,0:12:53.65,Default,,0,0,0,,<style.center>It is my intention\Nto conquer a dungeon.</style.center>
+Dialogue: 1,0:12:54.02,0:12:55.48,Default,,0,0,0,,<style.center>Why would you want to do that?</style.center>
+Dialogue: 1,0:12:55.73,0:12:56.90,Default,,0,0,0,,<style.center>[MASTOMA]\NThe battle for succession</style.center>
+Dialogue: 1,0:12:56.99,0:12:59.07,Default,,0,0,0,,<style.center>in Salmutaria has intensified.</style.center>
+Dialogue: 1,0:12:59.57,0:13:01.07,Default,,0,0,0,,<style.center>If I am to become king.</style.center>
+Dialogue: 1,0:13:01.45,0:13:04.54,Default,,0,0,0,,<style.center>I must demonstrate my skills\Nin a more visible manner.</style.center>
+Dialogue: 1,0:13:04.62,0:13:06.41,Default,,0,0,0,,<style.center>-[YUKE] Oh.\N-I assume you believe</style.center>
+Dialogue: 1,0:13:06.50,0:13:07.91,Default,,0,0,0,,<style.center>there are no dungeons located</style.center>
+Dialogue: 1,0:13:08.00,0:13:09.58,Default,,0,0,0,,<style.center>within the borders\Nof my country.</style.center>
+Dialogue: 1,0:13:10.12,0:13:12.33,Default,,0,0,0,,<style.center>Yes, I've heard that\Nit's a very stable area.</style.center>
+Dialogue: 1,0:13:13.00,0:13:14.29,Default,,0,0,0,,<style.center>You think that\Nbecause it's in</style.center>
+Dialogue: 1,0:13:14.38,0:13:16.76,Default,,0,0,0,,<style.center>our best interest\Nto have outsiders believe it.</style.center>
+Dialogue: 1,0:13:16.84,0:13:17.97,Default,,0,0,0,,<style.center>But no.</style.center>
+Dialogue: 1,0:13:18.05,0:13:19.05,Default,,0,0,0,,<style.center>That's not the truth.</style.center>
+Dialogue: 1,0:13:19.88,0:13:20.72,Default,,0,0,0,,<style.center>What?</style.center>
+Dialogue: 1,0:13:20.80,0:13:22.51,Default,,0,0,0,,<style.center>I'm saying you believe a lie.</style.center>
+Dialogue: 1,0:13:23.10,0:13:25.10,Default,,0,0,0,,<style.center>There is a dungeon\Nin Salmutaria.</style.center>
+Dialogue: 1,0:13:25.47,0:13:27.06,Default,,0,0,0,,<style.center>My ancestors hid it away.</style.center>
+Dialogue: 1,0:13:27.14,0:13:28.73,Default,,0,0,0,,<style.center>Whoa!\NIf it's that important,</style.center>
+Dialogue: 1,0:13:28.81,0:13:30.39,Default,,0,0,0,,<style.center>I can pretend\NI never heard you!</style.center>
+Dialogue: 1,0:13:30.48,0:13:32.98,Default,,0,0,0,,<style.center>Not a problem. I'm actually\Nvery forgetful, so you--</style.center>
+Dialogue: 1,0:13:33.06,0:13:35.61,Default,,0,0,0,,<style.center>I plan to conquer the dungeon\Nand use the achievement</style.center>
+Dialogue: 1,0:13:35.69,0:13:37.44,Default,,0,0,0,,<style.center>as an example of my abilities.</style.center>
+Dialogue: 1,0:13:38.19,0:13:39.99,Default,,0,0,0,,<style.center>Welp,\Nthere's no mishearing that.</style.center>
+Dialogue: 1,0:13:40.61,0:13:41.74,Default,,0,0,0,,<style.center>Problem is,</style.center>
+Dialogue: 1,0:13:41.82,0:13:44.24,Default,,0,0,0,,<style.center>there are no true adventurers\Nwithin my country.</style.center>
+Dialogue: 1,0:13:44.78,0:13:46.16,Default,,0,0,0,,<style.center>[exhales sharply]\NWait, so,</style.center>
+Dialogue: 1,0:13:46.24,0:13:48.00,Default,,0,0,0,,<style.center>does that mean\Nyou wanted Rain</style.center>
+Dialogue: 1,0:13:48.08,0:13:50.16,Default,,0,0,0,,<style.center>because you needed\Nan adventurer to help you?</style.center>
+Dialogue: 1,0:13:50.25,0:13:51.33,Default,,0,0,0,,<style.center>Hmm.</style.center>
+Dialogue: 1,0:13:51.42,0:13:53.38,Default,,0,0,0,,<style.center>Abandoned dungeons are unruly.</style.center>
+Dialogue: 1,0:13:53.46,0:13:54.84,Default,,0,0,0,,<style.center>This one's been a secret.</style.center>
+Dialogue: 1,0:13:55.34,0:13:56.80,Default,,0,0,0,,<style.center>I do not know this for sure,</style.center>
+Dialogue: 1,0:13:57.05,0:13:58.13,Default,,0,0,0,,<style.center>but I suspect something</style.center>
+Dialogue: 1,0:13:58.21,0:14:00.34,Default,,0,0,0,,<style.center>connected to\Nthe Salmutarian royal bloodline</style.center>
+Dialogue: 1,0:14:00.42,0:14:01.55,Default,,0,0,0,,<style.center>is hidden deep within it.</style.center>
+Dialogue: 1,0:14:02.51,0:14:03.39,Default,,0,0,0,,<style.center>Who knows?</style.center>
+Dialogue: 1,0:14:03.47,0:14:06.22,Default,,0,0,0,,<style.center>Perhaps even the Scepter\Nof True Kingship.</style.center>
+Dialogue: 1,0:14:06.76,0:14:08.31,Default,,0,0,0,,<style.center>The Scepter of True Kingship?</style.center>
+Dialogue: 1,0:14:08.64,0:14:10.98,Default,,0,0,0,,<style.center>In my land,\Nroyal succession is determined</style.center>
+Dialogue: 1,0:14:11.06,0:14:12.19,Default,,0,0,0,,<style.center>by one's achievements.</style.center>
+Dialogue: 1,0:14:12.60,0:14:14.94,Default,,0,0,0,,<style.center>But the scepter\Nonce decided our rulers.</style.center>
+Dialogue: 1,0:14:15.31,0:14:16.36,Default,,0,0,0,,<style.center>We know this from records</style.center>
+Dialogue: 1,0:14:16.44,0:14:18.53,Default,,0,0,0,,<style.center>dating back\Na dozen generations.</style.center>
+Dialogue: 1,0:14:19.53,0:14:21.15,Default,,0,0,0,,<style.center>To when the dungeon was hidden.</style.center>
+Dialogue: 1,0:14:21.24,0:14:22.28,Default,,0,0,0,,<style.center>Isn't that odd?</style.center>
+Dialogue: 1,0:14:22.95,0:14:23.95,Default,,0,0,0,,<style.center>Hmm.</style.center>
+Dialogue: 1,0:14:24.53,0:14:26.70,Default,,0,0,0,,<style.center>[chuckles]\NNow do you understand?</style.center>
+Dialogue: 1,0:14:27.33,0:14:30.45,Default,,0,0,0,,<style.center>That's why I wanted Rhaenys,\Nas well as her teammates.</style.center>
+Dialogue: 1,0:14:30.95,0:14:32.16,Default,,0,0,0,,<style.center>-Huh?!\N-But why?</style.center>
+Dialogue: 1,0:14:32.25,0:14:33.92,Default,,0,0,0,,<style.center>Plenty of people outrank us.</style.center>
+Dialogue: 1,0:14:34.46,0:14:36.42,Default,,0,0,0,,<style.center>I heard Clover was\None of Welmelia's</style.center>
+Dialogue: 1,0:14:36.50,0:14:37.88,Default,,0,0,0,,<style.center>most accomplished parties.</style.center>
+Dialogue: 1,0:14:38.21,0:14:39.13,Default,,0,0,0,,<style.center>And, of course,</style.center>
+Dialogue: 1,0:14:39.21,0:14:41.55,Default,,0,0,0,,<style.center>that fool Bran said\Nyou'd be a useful asset</style.center>
+Dialogue: 1,0:14:41.63,0:14:42.76,Default,,0,0,0,,<style.center>in other situations.</style.center>
+Dialogue: 1,0:14:42.84,0:14:44.30,Default,,0,0,0,,<style.center>-[RAIN] That's not what I mean.\N-Huh?</style.center>
+Dialogue: 1,0:14:44.68,0:14:46.68,Default,,0,0,0,,<style.center>Even if you had us\Nfighting at your side,</style.center>
+Dialogue: 1,0:14:46.76,0:14:48.64,Default,,0,0,0,,<style.center>there'd be\Nno loyalty between us.</style.center>
+Dialogue: 1,0:14:48.72,0:14:49.77,Default,,0,0,0,,<style.center>And no trust.</style.center>
+Dialogue: 1,0:14:50.10,0:14:53.31,Default,,0,0,0,,<style.center>You girls dedicated yourselves\Nto this Warlock, did you not?</style.center>
+Dialogue: 1,0:14:53.39,0:14:54.44,Default,,0,0,0,,<style.center>Yes, we did,</style.center>
+Dialogue: 1,0:14:54.52,0:14:56.61,Default,,0,0,0,,<style.center>but that's because\Nwe all really like Yuke.</style.center>
+Dialogue: 1,0:14:56.98,0:14:57.98,Default,,0,0,0,,<style.center>Hmm?</style.center>
+Dialogue: 1,0:14:58.69,0:15:00.03,Default,,0,0,0,,<style.center>My darling prince.</style.center>
+Dialogue: 1,0:15:00.11,0:15:01.65,Default,,0,0,0,,<style.center>Do not forget where we are.</style.center>
+Dialogue: 1,0:15:01.74,0:15:03.78,Default,,0,0,0,,<style.center>Women in this country\Nhave their own wills,</style.center>
+Dialogue: 1,0:15:03.86,0:15:05.07,Default,,0,0,0,,<style.center>just like their husbands.</style.center>
+Dialogue: 1,0:15:05.16,0:15:06.20,Default,,0,0,0,,<style.center>Mejarna!</style.center>
+Dialogue: 1,0:15:06.28,0:15:07.57,Default,,0,0,0,,<style.center>Why didn't you tell me sooner?</style.center>
+Dialogue: 1,0:15:07.66,0:15:10.49,Default,,0,0,0,,<style.center>I've explained it to you\Non many separate occasions.</style.center>
+Dialogue: 1,0:15:10.58,0:15:12.16,Default,,0,0,0,,<style.center>If you want\Nto reform your country,</style.center>
+Dialogue: 1,0:15:12.25,0:15:14.00,Default,,0,0,0,,<style.center>perhaps you ought\Nto listen to your wife more.</style.center>
+Dialogue: 1,0:15:14.08,0:15:15.96,Default,,0,0,0,,<style.center>And remember what she says.</style.center>
+Dialogue: 1,0:15:16.04,0:15:16.92,Default,,0,0,0,,<style.center>Uh.</style.center>
+Dialogue: 1,0:15:17.00,0:15:18.04,Default,,0,0,0,,<style.center>Well...</style.center>
+Dialogue: 1,0:15:18.13,0:15:19.17,Default,,0,0,0,,<style.center>[Yuke chuckles]</style.center>
+Dialogue: 1,0:15:19.67,0:15:20.50,Default,,0,0,0,,<style.center>[grunts]</style.center>
+Dialogue: 1,0:15:20.59,0:15:22.84,Default,,0,0,0,,<style.center>[MASTOMA] I don't know\Nwhy you find this so funny!</style.center>
+Dialogue: 1,0:15:23.34,0:15:25.13,Default,,0,0,0,,<style.center>Your wife will\Ntell you the same thing.</style.center>
+Dialogue: 1,0:15:25.55,0:15:27.18,Default,,0,0,0,,<style.center>Oh. Right.</style.center>
+Dialogue: 1,0:15:27.26,0:15:28.26,Default,,0,0,0,,<style.center>[both chuckle]</style.center>
+Dialogue: 1,0:15:29.22,0:15:30.93,Default,,0,0,0,,<style.center>[NENE] I'll go ahead of you\Nand let the others know</style.center>
+Dialogue: 1,0:15:31.01,0:15:33.48,Default,,0,0,0,,<style.center>-what happened!\N-[YUKE] Much appreciated!</style.center>
+Dialogue: 1,0:15:35.60,0:15:36.77,Default,,0,0,0,,<style.center>What should we do now?</style.center>
+Dialogue: 1,0:15:37.06,0:15:38.77,Default,,0,0,0,,<style.center>That's the big question.</style.center>
+Dialogue: 1,0:15:39.36,0:15:40.57,Default,,0,0,0,,<style.center>Let's have a team meeting.</style.center>
+Dialogue: 1,0:15:41.11,0:15:42.19,Default,,0,0,0,,<style.center>[RAIN]\NOkay.</style.center>
+Dialogue: 1,0:15:42.28,0:15:43.90,Default,,0,0,0,,<style.center>♪</style.center>
+Dialogue: 1,0:15:44.15,0:15:45.70,Default,,0,0,0,,<style.center>Sorry if I upset you.</style.center>
+Dialogue: 1,0:15:45.78,0:15:47.11,Default,,0,0,0,,<style.center>I'm the one who's sorry.</style.center>
+Dialogue: 1,0:15:47.20,0:15:48.20,Default,,0,0,0,,<style.center>It's so strange.</style.center>
+Dialogue: 1,0:15:48.28,0:15:51.33,Default,,0,0,0,,<style.center>I had no idea that Rune and I\Nwere gone for two entire weeks.</style.center>
+Dialogue: 1,0:15:51.41,0:15:52.74,Default,,0,0,0,,<style.center>The reason I went to the prince</style.center>
+Dialogue: 1,0:15:52.83,0:15:54.91,Default,,0,0,0,,<style.center>was so I could borrow\Nhis Seeker's Compass.</style.center>
+Dialogue: 1,0:15:55.00,0:15:56.33,Default,,0,0,0,,<style.center>[RAIN]\NI knew you were alive,</style.center>
+Dialogue: 1,0:15:56.42,0:15:58.29,Default,,0,0,0,,<style.center>but I thought maybe\Nyou couldn't find the exit</style.center>
+Dialogue: 1,0:15:58.38,0:16:00.34,Default,,0,0,0,,<style.center>wherever you were,\Nso, I was hoping</style.center>
+Dialogue: 1,0:16:00.42,0:16:02.21,Default,,0,0,0,,<style.center>I could give you\Ndirection somehow.</style.center>
+Dialogue: 1,0:16:02.30,0:16:04.42,Default,,0,0,0,,<style.center>To help you find your way\Nback home to us.</style.center>
+Dialogue: 1,0:16:04.51,0:16:06.05,Default,,0,0,0,,<style.center>In case\Nyou were wandering around</style.center>
+Dialogue: 1,0:16:06.13,0:16:07.63,Default,,0,0,0,,<style.center>lost and confused.</style.center>
+Dialogue: 1,0:16:08.39,0:16:09.64,Default,,0,0,0,,<style.center>-[RAIN] Yuke.\N-[Yuke gasps]</style.center>
+Dialogue: 1,0:16:10.14,0:16:12.35,Default,,0,0,0,,<style.center>[RAIN] [echoes]\NYuke, where are you?</style.center>
+Dialogue: 1,0:16:12.43,0:16:14.27,Default,,0,0,0,,<style.center>I heard you.\NAnd then,</style.center>
+Dialogue: 1,0:16:14.56,0:16:15.48,Default,,0,0,0,,<style.center>there was a light.</style.center>
+Dialogue: 1,0:16:15.56,0:16:17.06,Default,,0,0,0,,<style.center>That must've been\Nyou guiding me!</style.center>
+Dialogue: 1,0:16:17.94,0:16:19.77,Default,,0,0,0,,<style.center>You really did save me, Rain.</style.center>
+Dialogue: 1,0:16:20.02,0:16:21.94,Default,,0,0,0,,<style.center>I'm not sure what I would've\Ndone without you.</style.center>
+Dialogue: 1,0:16:22.86,0:16:23.86,Default,,0,0,0,,<style.center>Thank you.</style.center>
+Dialogue: 1,0:16:23.94,0:16:25.99,Default,,0,0,0,,<style.center>I had total faith\Nthat you would be okay.</style.center>
+Dialogue: 1,0:16:26.24,0:16:27.53,Default,,0,0,0,,<style.center>And also, I don't think</style.center>
+Dialogue: 1,0:16:27.61,0:16:29.57,Default,,0,0,0,,<style.center>the prince is your\Nnormal Salmutarian.</style.center>
+Dialogue: 1,0:16:29.95,0:16:33.12,Default,,0,0,0,,<style.center>Otherwise he would never agree\Nto the wager I proposed to him.</style.center>
+Dialogue: 1,0:16:33.62,0:16:34.83,Default,,0,0,0,,<style.center>[YUKE]\NI think you're right.</style.center>
+Dialogue: 1,0:16:34.91,0:16:36.62,Default,,0,0,0,,<style.center>[RAIN]\NWhich is why...</style.center>
+Dialogue: 1,0:16:36.71,0:16:37.71,Default,,0,0,0,,<style.center>[YUKE]\NI know.</style.center>
+Dialogue: 1,0:16:37.79,0:16:38.87,Default,,0,0,0,,<style.center>We should see\Nif there's anything</style.center>
+Dialogue: 1,0:16:38.96,0:16:40.04,Default,,0,0,0,,<style.center>we can do to help him.</style.center>
+Dialogue: 1,0:16:40.54,0:16:41.54,Default,,0,0,0,,<style.center>[RAIN]\NYeah.</style.center>
+Dialogue: 1,0:16:42.29,0:16:43.92,Default,,0,0,0,,<style.center>-[thwacks]\N-[YUKE] Ow!</style.center>
+Dialogue: 1,0:16:44.17,0:16:45.96,Default,,0,0,0,,<style.center>[groans]</style.center>
+Dialogue: 1,0:16:46.05,0:16:47.55,Default,,0,0,0,,<style.center>Don't make me worry\Nlike that, boy!</style.center>
+Dialogue: 1,0:16:47.63,0:16:49.47,Default,,0,0,0,,<style.center>[YUKE]\NSincerest apologies.</style.center>
+Dialogue: 1,0:16:49.55,0:16:50.76,Default,,0,0,0,,<style.center>[BODEMAN]\NWell, what a day.</style.center>
+Dialogue: 1,0:16:50.84,0:16:52.89,Default,,0,0,0,,<style.center>The missing members of Clover\Nhave returned.</style.center>
+Dialogue: 1,0:16:53.26,0:16:55.31,Default,,0,0,0,,<style.center>The situation's not\Nas bad as I feared.</style.center>
+Dialogue: 1,0:16:55.39,0:16:56.68,Default,,0,0,0,,<style.center>Good to see you, Rain.</style.center>
+Dialogue: 1,0:16:56.77,0:16:58.14,Default,,0,0,0,,<style.center>I'm glad that you're okay!</style.center>
+Dialogue: 1,0:16:58.23,0:17:00.23,Default,,0,0,0,,<style.center>I'm happy\Nyou're back safe as well.</style.center>
+Dialogue: 1,0:17:00.73,0:17:02.36,Default,,0,0,0,,<style.center>A triumphant return.</style.center>
+Dialogue: 1,0:17:02.44,0:17:04.86,Default,,0,0,0,,<style.center>I want to hear everything\Nthat happened in Glad Shi-im.</style.center>
+Dialogue: 1,0:17:05.11,0:17:06.40,Default,,0,0,0,,<style.center>After you've rested.</style.center>
+Dialogue: 1,0:17:06.74,0:17:07.69,Default,,0,0,0,,<style.center>Yes, Sir.</style.center>
+Dialogue: 1,0:17:07.99,0:17:09.45,Default,,0,0,0,,<style.center>[BEDIBORE] Good work\Nconquering the dungeon,</style.center>
+Dialogue: 1,0:17:09.53,0:17:10.41,Default,,0,0,0,,<style.center>Yuke Feldio.</style.center>
+Dialogue: 1,0:17:10.49,0:17:11.53,Default,,0,0,0,,<style.center>-The Hero.\N-[Yuke gasps]</style.center>
+Dialogue: 1,0:17:11.78,0:17:13.62,Default,,0,0,0,,<style.center>I'll happily\Ndrop that heavy label.</style.center>
+Dialogue: 1,0:17:13.70,0:17:15.08,Default,,0,0,0,,<style.center>Just as soon\Nas we're done here.</style.center>
+Dialogue: 1,0:17:15.45,0:17:16.54,Default,,0,0,0,,<style.center>We're safe now.</style.center>
+Dialogue: 1,0:17:16.62,0:17:17.96,Default,,0,0,0,,<style.center>The culling\Nand the twilight city</style.center>
+Dialogue: 1,0:17:18.04,0:17:19.04,Default,,0,0,0,,<style.center>are both gone.</style.center>
+Dialogue: 1,0:17:19.67,0:17:21.50,Default,,0,0,0,,<style.center>I'll write up\Na quest log at once.</style.center>
+Dialogue: 1,0:17:21.75,0:17:22.79,Default,,0,0,0,,<style.center>Uh-mm.</style.center>
+Dialogue: 1,0:17:22.88,0:17:24.17,Default,,0,0,0,,<style.center>Members of Clover.</style.center>
+Dialogue: 1,0:17:24.59,0:17:25.80,Default,,0,0,0,,<style.center>It seems your leader here</style.center>
+Dialogue: 1,0:17:25.88,0:17:28.17,Default,,0,0,0,,<style.center>has some troubling\Nworkaholic tendencies.</style.center>
+Dialogue: 1,0:17:28.26,0:17:29.84,Default,,0,0,0,,<style.center>-Huh?\N-Make sure he gets</style.center>
+Dialogue: 1,0:17:29.93,0:17:32.30,Default,,0,0,0,,<style.center>plenty of rest and relaxation\Nfor a few days.</style.center>
+Dialogue: 1,0:17:32.39,0:17:34.47,Default,,0,0,0,,<style.center>If anything comes up,\Nlet the guild know.</style.center>
+Dialogue: 1,0:17:34.56,0:17:36.06,Default,,0,0,0,,<style.center>I don't want ya\Nletting this idiot</style.center>
+Dialogue: 1,0:17:36.14,0:17:37.68,Default,,0,0,0,,<style.center>wear himself out even more.</style.center>
+Dialogue: 1,0:17:38.02,0:17:40.56,Default,,0,0,0,,<style.center>-You can count on us, ma'am.\N-I'll force him to sleep.</style.center>
+Dialogue: 1,0:17:40.64,0:17:42.73,Default,,0,0,0,,<style.center>-[RAIN] Hm.\N-I swear on Mamar's name</style.center>
+Dialogue: 1,0:17:42.81,0:17:43.81,Default,,0,0,0,,<style.center>that we'll watch him.</style.center>
+Dialogue: 1,0:17:44.11,0:17:45.44,Default,,0,0,0,,<style.center>And I can help them!</style.center>
+Dialogue: 1,0:17:45.52,0:17:46.53,Default,,0,0,0,,<style.center>-[YUKE] Hey, now.\N-You guys can</style.center>
+Dialogue: 1,0:17:46.61,0:17:47.90,Default,,0,0,0,,<style.center>count on my assistance.</style.center>
+Dialogue: 1,0:17:47.99,0:17:49.32,Default,,0,0,0,,<style.center>[YUKE]\NNot you, too!</style.center>
+Dialogue: 1,0:17:49.40,0:17:50.28,Default,,0,0,0,,<style.center>[chuckles]</style.center>
+Dialogue: 1,0:17:50.36,0:17:51.91,Default,,0,0,0,,<style.center>I'll be taking my leave, then.</style.center>
+Dialogue: 1,0:17:52.49,0:17:54.83,Default,,0,0,0,,<style.center>We'll schedule our\Ndebriefing sometime soon.</style.center>
+Dialogue: 1,0:17:55.91,0:17:56.91,Default,,0,0,0,,<style.center>You'll rest.</style.center>
+Dialogue: 1,0:17:56.99,0:17:58.66,Default,,0,0,0,,<style.center>-Or I'll make ya regret it.\N-Uh?</style.center>
+Dialogue: 1,0:17:59.29,0:18:00.50,Default,,0,0,0,,<style.center>I understand.</style.center>
+Dialogue: 1,0:18:02.08,0:18:03.88,Default,,0,0,0,,<style.center>Wow!\NThe meal was wonderful.</style.center>
+Dialogue: 1,0:18:03.96,0:18:06.25,Default,,0,0,0,,<style.center>[FINA] I wish I'd been able\Nto make it more of a party.</style.center>
+Dialogue: 1,0:18:06.34,0:18:08.21,Default,,0,0,0,,<style.center>But I hope it filled you up\Nall the same.</style.center>
+Dialogue: 1,0:18:08.30,0:18:11.09,Default,,0,0,0,,<style.center>It did. It's exactly\Nwhat the team needed, Fina.</style.center>
+Dialogue: 1,0:18:11.72,0:18:12.89,Default,,0,0,0,,<style.center>Next time\NI'll have to make sure</style.center>
+Dialogue: 1,0:18:12.97,0:18:15.14,Default,,0,0,0,,<style.center>that we have a proper feast\Nand celebration.</style.center>
+Dialogue: 1,0:18:15.76,0:18:17.89,Default,,0,0,0,,<style.center>How are you feeling now, sir?\NBetter?</style.center>
+Dialogue: 1,0:18:18.31,0:18:20.43,Default,,0,0,0,,<style.center>Yeah.\NApologies again.</style.center>
+Dialogue: 1,0:18:20.52,0:18:22.44,Default,,0,0,0,,<style.center>I didn't mean\Nto stress everybody out.</style.center>
+Dialogue: 1,0:18:22.52,0:18:25.15,Default,,0,0,0,,<style.center>-I'm sorry, too.\N-Don't dwell on it.</style.center>
+Dialogue: 1,0:18:25.23,0:18:26.23,Default,,0,0,0,,<style.center>You're both back.</style.center>
+Dialogue: 1,0:18:26.32,0:18:28.11,Default,,0,0,0,,<style.center>Rune is safe.\NIt's fine.</style.center>
+Dialogue: 1,0:18:28.19,0:18:29.32,Default,,0,0,0,,<style.center>[NENE]\NThank goodness!</style.center>
+Dialogue: 1,0:18:29.78,0:18:30.74,Default,,0,0,0,,<style.center>[chuckles softly]</style.center>
+Dialogue: 1,0:18:30.82,0:18:31.74,Default,,0,0,0,,<style.center>Speaking of...</style.center>
+Dialogue: 1,0:18:31.82,0:18:33.91,Default,,0,0,0,,<style.center>I'm afraid it's about time\Nfor you to get to bed.</style.center>
+Dialogue: 1,0:18:33.99,0:18:35.99,Default,,0,0,0,,<style.center>Huh?\NBut I'm not tired yet!</style.center>
+Dialogue: 1,0:18:36.28,0:18:38.20,Default,,0,0,0,,<style.center>That's too bad.\NYou need sleep.</style.center>
+Dialogue: 1,0:18:38.29,0:18:40.00,Default,,0,0,0,,<style.center>Will you take her\Nup to her room, Nene?</style.center>
+Dialogue: 1,0:18:40.29,0:18:41.29,Default,,0,0,0,,<style.center>[NENE]\NYou got it!</style.center>
+Dialogue: 1,0:18:41.71,0:18:42.87,Default,,0,0,0,,<style.center>Say g'night!</style.center>
+Dialogue: 1,0:18:42.96,0:18:43.96,Default,,0,0,0,,<style.center>Ah...</style.center>
+Dialogue: 1,0:18:44.25,0:18:45.58,Default,,0,0,0,,<style.center>You can escort Mr. Feldio</style.center>
+Dialogue: 1,0:18:45.67,0:18:47.04,Default,,0,0,0,,<style.center>-to the hot spring now, Marina.\N-Huh?!</style.center>
+Dialogue: 1,0:18:47.13,0:18:48.92,Default,,0,0,0,,<style.center>Not necessary!\NI can go by myself!</style.center>
+Dialogue: 1,0:18:49.17,0:18:51.42,Default,,0,0,0,,<style.center>Watch him closely\Nto make sure he relaxes.</style.center>
+Dialogue: 1,0:18:51.51,0:18:52.59,Default,,0,0,0,,<style.center>-[MARINA] Will do!\N-[Rain giggles]</style.center>
+Dialogue: 1,0:18:53.05,0:18:54.18,Default,,0,0,0,,<style.center>No use fighting it!</style.center>
+Dialogue: 1,0:18:54.26,0:18:56.55,Default,,0,0,0,,<style.center>You know, you're pulling\Nmy arm pretty hard there.</style.center>
+Dialogue: 1,0:18:56.64,0:18:57.64,Default,,0,0,0,,<style.center>I'll join you.</style.center>
+Dialogue: 1,0:18:57.72,0:18:58.72,Default,,0,0,0,,<style.center>Uh?</style.center>
+Dialogue: 1,0:18:59.31,0:19:00.52,Default,,0,0,0,,<style.center>No.\NStay.</style.center>
+Dialogue: 1,0:19:00.60,0:19:03.14,Default,,0,0,0,,<style.center>You need to learn your lesson\Nfor acting out on your own.</style.center>
+Dialogue: 1,0:19:03.23,0:19:04.85,Default,,0,0,0,,<style.center>Even if it was\Nbecause you were worried</style.center>
+Dialogue: 1,0:19:04.94,0:19:07.15,Default,,0,0,0,,<style.center>about our beloved leader,\Nyou could've been hurt.</style.center>
+Dialogue: 1,0:19:07.23,0:19:08.23,Default,,0,0,0,,<style.center>[whimpering]</style.center>
+Dialogue: 1,0:19:09.86,0:19:12.86,Default,,0,0,0,,<style.center>[water splashing]</style.center>
+Dialogue: 1,0:19:13.20,0:19:14.95,Default,,0,0,0,,<style.center>Uh.\NMarina?</style.center>
+Dialogue: 1,0:19:15.49,0:19:17.87,Default,,0,0,0,,<style.center>-Yes?\N-Why exactly are you here?</style.center>
+Dialogue: 1,0:19:17.95,0:19:18.78,Default,,0,0,0,,<style.center>With me?</style.center>
+Dialogue: 1,0:19:18.87,0:19:20.74,Default,,0,0,0,,<style.center>Silk told me\Nto keep an eye on you.</style.center>
+Dialogue: 1,0:19:20.83,0:19:22.87,Default,,0,0,0,,<style.center>But I said I'd be fine.</style.center>
+Dialogue: 1,0:19:23.16,0:19:24.83,Default,,0,0,0,,<style.center>I was really worried, you know.</style.center>
+Dialogue: 1,0:19:24.92,0:19:26.12,Default,,0,0,0,,<style.center>[YUKE]\NYeah, you said that.</style.center>
+Dialogue: 1,0:19:26.21,0:19:27.33,Default,,0,0,0,,<style.center>But maybe, um...</style.center>
+Dialogue: 1,0:19:27.42,0:19:29.25,Default,,0,0,0,,<style.center>You could leave\Nsome space between us?</style.center>
+Dialogue: 1,0:19:29.75,0:19:30.75,Default,,0,0,0,,<style.center>-Nope.\N-Uh!</style.center>
+Dialogue: 1,0:19:30.84,0:19:32.51,Default,,0,0,0,,<style.center>[MARINA] You have\Ntwo weeks' worth of affection</style.center>
+Dialogue: 1,0:19:32.59,0:19:33.59,Default,,0,0,0,,<style.center>to make up for.</style.center>
+Dialogue: 1,0:19:33.67,0:19:34.84,Default,,0,0,0,,<style.center>[Yuke exhales deeply]</style.center>
+Dialogue: 1,0:19:35.09,0:19:37.05,Default,,0,0,0,,<style.center>Wait!\NYou gave up just now!</style.center>
+Dialogue: 1,0:19:37.14,0:19:39.47,Default,,0,0,0,,<style.center>Boo. This is supposed to be\Na two-way street,</style.center>
+Dialogue: 1,0:19:39.56,0:19:41.18,Default,,0,0,0,,<style.center>but I'm giving you\Nall the attention.</style.center>
+Dialogue: 1,0:19:41.64,0:19:43.06,Default,,0,0,0,,<style.center>[YUKE]\NOkay, Princess.</style.center>
+Dialogue: 1,0:19:43.14,0:19:44.23,Default,,0,0,0,,<style.center>What's your demand?</style.center>
+Dialogue: 1,0:19:44.31,0:19:45.35,Default,,0,0,0,,<style.center>[MARINA]\NWhat a way to put it.</style.center>
+Dialogue: 1,0:19:46.23,0:19:47.27,Default,,0,0,0,,<style.center>[YUKE]\NI upset you.</style.center>
+Dialogue: 1,0:19:47.35,0:19:48.48,Default,,0,0,0,,<style.center>Ask me for anything.</style.center>
+Dialogue: 1,0:19:48.81,0:19:51.19,Default,,0,0,0,,<style.center>It's hard to come up with\Nsomething on the spot, though.</style.center>
+Dialogue: 1,0:19:51.28,0:19:52.28,Default,,0,0,0,,<style.center>Unless...</style.center>
+Dialogue: 1,0:19:52.61,0:19:54.86,Default,,0,0,0,,<style.center>Hmm.\NI can really ask for anything?</style.center>
+Dialogue: 1,0:19:55.24,0:19:57.45,Default,,0,0,0,,<style.center>Anything that's within\Nmy power to give.</style.center>
+Dialogue: 1,0:19:57.78,0:19:58.91,Default,,0,0,0,,<style.center>Right.</style.center>
+Dialogue: 1,0:19:58.99,0:20:00.45,Default,,0,0,0,,<style.center>Then I'll go ahead and ask you.</style.center>
+Dialogue: 1,0:20:00.91,0:20:02.04,Default,,0,0,0,,<style.center>-Ready?\N-[YUKE] Sure.</style.center>
+Dialogue: 1,0:20:02.45,0:20:03.83,Default,,0,0,0,,<style.center>And you're sure you're sure?</style.center>
+Dialogue: 1,0:20:03.91,0:20:05.25,Default,,0,0,0,,<style.center>[YUKE]\NTrust me. Yes.</style.center>
+Dialogue: 1,0:20:06.54,0:20:08.33,Default,,0,0,0,,<style.center>[inaudible whispering]</style.center>
+Dialogue: 1,0:20:11.17,0:20:12.46,Default,,0,0,0,,<style.center>[YUKE] [gasps]\NHuh?</style.center>
+Dialogue: 1,0:20:12.71,0:20:13.67,Default,,0,0,0,,<style.center>You want what?</style.center>
+Dialogue: 1,0:20:13.76,0:20:15.47,Default,,0,0,0,,<style.center>You said\NI could ask for anything!</style.center>
+Dialogue: 1,0:20:15.55,0:20:16.63,Default,,0,0,0,,<style.center>Yeah, I did, but...</style.center>
+Dialogue: 1,0:20:17.01,0:20:18.43,Default,,0,0,0,,<style.center>Okay, you know what?</style.center>
+Dialogue: 1,0:20:18.80,0:20:20.14,Default,,0,0,0,,<style.center>Fine.\NI will.</style.center>
+Dialogue: 1,0:20:20.39,0:20:21.85,Default,,0,0,0,,<style.center>Really, do you swear it?</style.center>
+Dialogue: 1,0:20:22.14,0:20:23.52,Default,,0,0,0,,<style.center>Leaders keep their word.</style.center>
+Dialogue: 1,0:20:23.60,0:20:26.14,Default,,0,0,0,,<style.center>Ah! Yay!\NI can't wait for this.</style.center>
+Dialogue: 1,0:20:26.23,0:20:27.31,Default,,0,0,0,,<style.center>[Marina laughs excitedly]</style.center>
+Dialogue: 1,0:20:27.39,0:20:28.56,Default,,0,0,0,,<style.center>-[water splashes]\N-[both screaming]</style.center>
+Dialogue: 1,0:20:28.81,0:20:29.98,Default,,0,0,0,,<style.center>[gasps]</style.center>
+Dialogue: 1,0:20:30.06,0:20:31.36,Default,,0,0,0,,<style.center>-It's Rune!\N-[NIBERUNE] No fair</style.center>
+Dialogue: 1,0:20:31.44,0:20:33.11,Default,,0,0,0,,<style.center>getting Yuke to yourself,\NMarina!</style.center>
+Dialogue: 1,0:20:33.19,0:20:34.86,Default,,0,0,0,,<style.center>I'm bathing in the hot spring\Nwith him, too.</style.center>
+Dialogue: 1,0:20:34.94,0:20:36.57,Default,,0,0,0,,<style.center>-Rune! Get back here!\N-Uh?</style.center>
+Dialogue: 1,0:20:36.65,0:20:38.74,Default,,0,0,0,,<style.center>We told you\Nit's time for you to go to bed!</style.center>
+Dialogue: 1,0:20:38.82,0:20:40.70,Default,,0,0,0,,<style.center>[NIBERUNE] Why don't you\Nget in with us instead?</style.center>
+Dialogue: 1,0:20:40.78,0:20:42.45,Default,,0,0,0,,<style.center>-[gasps]\N-Go tell the others</style.center>
+Dialogue: 1,0:20:42.53,0:20:43.62,Default,,0,0,0,,<style.center>and we'll all have a soak.</style.center>
+Dialogue: 1,0:20:43.70,0:20:44.70,Default,,0,0,0,,<style.center>-Yeah?\N-Uh.</style.center>
+Dialogue: 1,0:20:45.08,0:20:46.29,Default,,0,0,0,,<style.center>I'll be right back.</style.center>
+Dialogue: 1,0:20:46.37,0:20:48.12,Default,,0,0,0,,<style.center>[water splashing]</style.center>
+Dialogue: 1,0:20:48.21,0:20:51.04,Default,,0,0,0,,<style.center>♪</style.center>
+Dialogue: 1,0:20:51.92,0:20:53.80,Default,,0,0,0,,<style.center>Doesn't this feel great, Yuke?</style.center>
+Dialogue: 1,0:20:53.88,0:20:55.34,Default,,0,0,0,,<style.center>Yes.\NTell us.</style.center>
+Dialogue: 1,0:20:55.42,0:20:57.47,Default,,0,0,0,,<style.center>You're relaxed\Naren't you, Mr. Feldio?</style.center>
+Dialogue: 1,0:20:58.09,0:21:00.09,Default,,0,0,0,,<style.center>Having a hot bath\Nwith the entire party</style.center>
+Dialogue: 1,0:21:00.18,0:21:01.51,Default,,0,0,0,,<style.center>is just want you needed?</style.center>
+Dialogue: 1,0:21:01.60,0:21:03.43,Default,,0,0,0,,<style.center>Hey.\NYou turned bright red!</style.center>
+Dialogue: 1,0:21:03.89,0:21:04.89,Default,,0,0,0,,<style.center>-Are you okay?\N-[whimpering]</style.center>
+Dialogue: 1,0:21:05.18,0:21:07.10,Default,,0,0,0,,<style.center>Talk to us.\NDid you overheat?</style.center>
+Dialogue: 1,0:21:07.18,0:21:09.27,Default,,0,0,0,,<style.center>[all laughing]</style.center>
+Dialogue: 1,0:21:09.35,0:21:10.73,Default,,0,0,0,,<style.center>[SILK]\NLook at his face!</style.center>
+Dialogue: 1,0:21:10.81,0:21:12.69,Default,,0,0,0,,<style.center>[indistinct chatter]</style.center>
+Dialogue: 1,0:21:12.77,0:21:13.94,Default,,0,0,0,,<style.center>[all laugh]</style.center>
+Dialogue: 1,0:22:46.20,0:22:48.83,Default,,0,0,0,,<style.center>[CAMERAT] Next time,\N"The Seven-Leaf Clover."</style.center>
+Dialogue: 1,0:22:49.08,0:22:50.00,Default,,0,0,0,,<style.center>THE SEVEN-LEAF CLOVER</style.center>
+
+ 

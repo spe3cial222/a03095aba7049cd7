@@ -1,0 +1,430 @@
+[Script Info]
+Title: English (US)
+ScaledBorderAndShadow: yes
+Original Script: kodansha  [http://www.crunchyroll.com/user/kodansha]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: top,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: italicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: flashback,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashback italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: flashbacktop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,0,0,0,100,100,0,0,1,2,1,8,0020,0020,0018,0
+Style: flashbackitalicstop,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00400000,&H00400000,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: overlaptop,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,0
+Style: overlap italics,Trebuchet MS,24,&H007FD3F2,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,0
+Style: main,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,1,2,0010,0010,0018,1
+Style: Narration,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000050,&H00000050,0,-1,0,0,100,100,0,0,1,2,1,8,0010,0010,0018,1
+Style: sign_generic,Arial,20,&H00000000,&H000000FF,&H00FFFFFF,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0010,0010,0010,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:00:01.37,0:00:04.73,Default,Bran,0000,0000,0000,,Rhaenys, I'd like to discuss \Nsomething with you.
+Dialogue: 0,0:00:04.73,0:00:06.43,Default,Rain,0000,0000,0000,,I have nothing to say.
+Dialogue: 0,0:00:06.43,0:00:08.48,Default,Rain,0000,0000,0000,,I told you to stay away from me.
+Dialogue: 0,0:00:08.82,0:00:11.72,Default,Bran,0000,0000,0000,,You're looking for Yuke Feldio, are you not?
+Dialogue: 0,0:00:12.29,0:00:15.46,Default,Bran,0000,0000,0000,,It's not as if there's no \Nway to find him at all.
+Dialogue: 0,0:00:15.46,0:00:16.99,Default,Rain,0000,0000,0000,,What are you saying?
+Dialogue: 0,0:00:16.99,0:00:20.49,sign_generic,Text,0000,0000,0000,,{\b1\bord1.5\fade(350,1)\fs28\an8\3c&HE8E8E8&\pos(320,249.457)}Seeker's Compass
+Dialogue: 0,0:00:16.99,0:00:20.49,top,Bran,0000,0000,0000,,Are you familiar with an artifact \Ncalled the Seeker's Compass?
+Dialogue: 0,0:00:21.58,0:00:27.28,Default,Bran,0000,0000,0000,,Yes! It's a compass that reveals the \Nlocation of anything its user seeks.
+Dialogue: 0,0:00:27.28,0:00:30.73,Default,Bran,0000,0000,0000,,From hidden treasures to missing persons...
+Dialogue: 0,0:00:30.73,0:00:31.83,Default,Bran,0000,0000,0000,,Anything.
+Dialogue: 0,0:00:31.83,0:00:33.17,Default,Rain,0000,0000,0000,,You have one?
+Dialogue: 0,0:00:33.17,0:00:34.26,Default,Bran,0000,0000,0000,,No...
+Dialogue: 0,0:00:34.61,0:00:37.62,Default,Bran,0000,0000,0000,,Though I do know someone who might.
+Dialogue: 0,0:00:37.62,0:00:39.02,Default,Rain,0000,0000,0000,,Tell me!
+Dialogue: 0,0:00:39.02,0:00:42.27,Default,Bran,0000,0000,0000,,Is that how you ask someone for a favor?
+Dialogue: 0,0:00:44.60,0:00:46.27,Default,Rain,0000,0000,0000,,Please tell me who has it.
+Dialogue: 0,0:00:47.76,0:00:50.52,Default,Bran,0000,0000,0000,,Prince Mastoma has the compass.
+Dialogue: 0,0:00:51.58,0:00:54.45,Default,Bran,0000,0000,0000,,You can negotiate with him for it yourself.
+Dialogue: 0,0:00:54.45,0:00:58.97,Default,Bran,0000,0000,0000,,If you can avoid offending him,\N he might lend it to you.
+Dialogue: 0,0:00:59.53,0:01:02.68,Default,Bran,0000,0000,0000,,But if you don't believe me,
+Dialogue: 0,0:01:02.68,0:01:03.91,Default,Bran,0000,0000,0000,,then we're done here.
+Dialogue: 0,0:01:04.65,0:01:08.92,Default,Bran,0000,0000,0000,,Have fun waiting for the \NAdventurer's Guild to find his body.
+Dialogue: 0,0:01:09.64,0:01:12.08,Default,Rain,0000,0000,0000,,All right. I'll go.
+Dialogue: 0,0:01:13.25,0:01:15.77,Default,Bran,0000,0000,0000,,Both the prince and I are busy men.
+Dialogue: 0,0:01:15.77,0:01:17.20,Default,Bran,0000,0000,0000,,We will depart at once.
+Dialogue: 0,0:01:17.20,0:01:18.18,Default,Rain,0000,0000,0000,,Right now?
+Dialogue: 0,0:01:18.18,0:01:22.54,Default,Bran,0000,0000,0000,,We nobles don't have all the \Ntime in the world, you know.
+Dialogue: 0,0:01:22.54,0:01:24.66,Default,Bran,0000,0000,0000,,And the man we're seeing is royalty.
+Dialogue: 0,0:01:24.66,0:01:27.31,Default,Bran,0000,0000,0000,,An audience with him requires \Ncertain procedures.
+Dialogue: 0,0:01:28.19,0:01:31.22,Default,Rain,0000,0000,0000,,Fine. I'll go with you.
+Dialogue: 0,0:01:31.22,0:01:33.89,Default,Bran,0000,0000,0000,,You're worried about your friends, aren't you?
+Dialogue: 0,0:01:33.89,0:01:36.32,Default,Bran,0000,0000,0000,,Write them a letter in the carriage.
+Dialogue: 0,0:01:36.32,0:01:38.06,Default,Bran,0000,0000,0000,,I'll have it sent to their lodging.
+Dialogue: 0,0:01:42.85,0:01:44.58,italics,Bran INT,0000,0000,0000,,Yuke Feldio...
+Dialogue: 0,0:01:44.58,0:01:46.56,italics,Bran INT,0000,0000,0000,,If you're lucky enough to \Nhave your corpse found,
+Dialogue: 0,0:01:46.56,0:01:49.01,italics,Bran INT,0000,0000,0000,,I'll buy some flowers to put on your grave...
+Dialogue: 0,0:01:49.01,0:01:52.58,italics,Bran INT,0000,0000,0000,,with the money I make selling your woman!
+Dialogue: 0,0:02:03.14,0:02:10.10,sign_generic,Title,0000,0000,0000,,{\an8\b1\fnGeorgia\fs18\blur2\bord1.5\c&H331F18&\3c&HCBCBCB&}I Left My A-Rank Party to Help My Former \NStudents Reach the Dungeon Depths
+Dialogue: 0,0:03:25.22,0:03:31.73,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs14\an7\pos(219.831,292.081)}Episode 16:
+Dialogue: 0,0:03:25.22,0:03:31.73,sign_generic,Title,0000,0000,0000,,{\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fade(450,450)\fs21\an8\pos(455.708,279.977)}Return From the Twilight, And...
+Dialogue: 0,0:03:30.80,0:03:33.94,top,Yuke,0000,0000,0000,,"Achromatic Darkness" sure \Nturned out to be an apt name.
+Dialogue: 0,0:03:33.94,0:03:36.58,Default,Yuke,0000,0000,0000,,No matter how far I go, I can't see a thing.
+Dialogue: 0,0:03:36.58,0:03:37.73,Default,Yuke,0000,0000,0000,,Nothing changes.
+Dialogue: 0,0:03:38.04,0:03:42.00,Default,Yuke,0000,0000,0000,,I can't even tell if I'm \Nmaking progress, falling,
+Dialogue: 0,0:03:42.00,0:03:44.24,Default,Yuke,0000,0000,0000,,or just standing still.
+Dialogue: 0,0:03:48.72,0:03:50.00,italics,Rain,0000,0000,0000,,Yuke...
+Dialogue: 0,0:03:52.67,0:03:53.50,Default,Yuke,0000,0000,0000,,Rain?
+Dialogue: 0,0:03:58.09,0:03:59.54,Default,Yuke,0000,0000,0000,,What's that?
+Dialogue: 0,0:03:59.54,0:04:01.01,Default,Niberune,0000,0000,0000,,A light...
+Dialogue: 0,0:04:01.37,0:04:02.82,Default,Yuke,0000,0000,0000,,It's probably the exit.
+Dialogue: 0,0:04:02.82,0:04:04.34,Default,Niberune,0000,0000,0000,,You can tell?
+Dialogue: 0,0:04:04.34,0:04:07.01,Default,Yuke,0000,0000,0000,,No, but it feels like it.
+Dialogue: 0,0:04:08.07,0:04:09.00,Default,Yuke,0000,0000,0000,,Shall we?
+Dialogue: 0,0:04:09.66,0:04:10.40,Default,Niberune,0000,0000,0000,,Yeah.
+Dialogue: 0,0:04:16.57,0:04:19.00,Default,Yuke,0000,0000,0000,,Hold on tight, Rune.
+Dialogue: 0,0:04:19.00,0:04:19.89,Default,Niberune,0000,0000,0000,,Okay.
+Dialogue: 0,0:04:49.34,0:04:51.26,Default,Yuke,0000,0000,0000,,You okay, Rune?
+Dialogue: 0,0:04:51.99,0:04:53.31,Default,Niberune,0000,0000,0000,,Wasn't expecting that...
+Dialogue: 0,0:05:02.88,0:05:04.82,Default,Yuke,0000,0000,0000,,I'll start a fire, okay?
+Dialogue: 0,0:05:07.23,0:05:08.69,Default,Niberune,0000,0000,0000,,It's so warm.
+Dialogue: 0,0:05:08.69,0:05:10.14,Default,Yuke,0000,0000,0000,,I feel alive again.
+Dialogue: 0,0:05:10.14,0:05:14.08,Default,Yuke,0000,0000,0000,,I'm glad we made it out of there alive.
+Dialogue: 0,0:05:14.08,0:05:16.39,Default,Yuke,0000,0000,0000,,Let's get moving once our clothes are dry.
+Dialogue: 0,0:05:16.39,0:05:18.58,Default,Niberune,0000,0000,0000,,Where do you suppose we are?
+Dialogue: 0,0:05:18.88,0:05:21.59,Default,Yuke,0000,0000,0000,,I recognize the shape of that mountain.
+Dialogue: 0,0:05:21.59,0:05:25.28,Default,Yuke,0000,0000,0000,,I'm pretty sure this river is \None that flows out of Lake Ryne.
+Dialogue: 0,0:05:25.28,0:05:28.26,Default,Yuke,0000,0000,0000,,If it is, Duna can't be that far away.
+Dialogue: 0,0:05:28.26,0:05:30.72,Default,Yuke,0000,0000,0000,,Once we find the road, we should \Nbe able to hail a stagecoach.
+Dialogue: 0,0:05:31.07,0:05:34.22,Default,Niberune,0000,0000,0000,,Yeah! Let's get back to the girls!
+Dialogue: 0,0:05:34.75,0:05:37.98,Default,Yuke,0000,0000,0000,,Yeah. I can't wait to see everyone.
+Dialogue: 0,0:05:46.41,0:05:50.62,Default,Fina,0000,0000,0000,,Everyone! It's Yuke and Rune!\N They've returned!
+Dialogue: 0,0:05:50.91,0:05:53.92,Default,Yuke,0000,0000,0000,,We finally made it. Way to go.
+Dialogue: 0,0:05:53.92,0:05:55.67,Default,Niberune,0000,0000,0000,,I'm so tired.
+Dialogue: 0,0:05:55.67,0:05:58.30,Default,Yuke,0000,0000,0000,,You need a good night's sleep in a warm bed.
+Dialogue: 0,0:06:01.35,0:06:03.77,Default,Yuke,0000,0000,0000,,We're back, and Rune's safe.
+Dialogue: 0,0:06:03.77,0:06:05.37,Default,Marina,0000,0000,0000,,Yuke! Rune!
+Dialogue: 0,0:06:05.37,0:06:07.01,Default,Yuke,0000,0000,0000,,H-Hey...
+Dialogue: 0,0:06:06.08,0:06:07.01,top,Silk,0000,0000,0000,,Thank goodness!
+Dialogue: 0,0:06:07.01,0:06:08.76,Default,Niberune,0000,0000,0000,,That hurts...
+Dialogue: 0,0:06:08.76,0:06:10.01,Default,Marina,0000,0000,0000,,Oh, sorry!
+Dialogue: 0,0:06:10.01,0:06:11.70,Default,Silk,0000,0000,0000,,I'm so glad you're safe!
+Dialogue: 0,0:06:11.70,0:06:13.39,Default,Marina,0000,0000,0000,,We were worried, you know!
+Dialogue: 0,0:06:13.84,0:06:15.94,Default,Yuke,0000,0000,0000,,Y-Yeah... Thanks.
+Dialogue: 0,0:06:15.94,0:06:18.60,Default,Yuke,0000,0000,0000,,But don't you think this is a bit much?
+Dialogue: 0,0:06:18.60,0:06:21.65,Default,Marina,0000,0000,0000,,What are you talking about?! \NYou were gone for two weeks!
+Dialogue: 0,0:06:21.65,0:06:22.15,Default,Yuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:06:22.42,0:06:25.40,Default,Silk,0000,0000,0000,,You have no idea how worried we were!
+Dialogue: 0,0:06:25.72,0:06:27.22,Default,Yuke,0000,0000,0000,,Two weeks?
+Dialogue: 0,0:06:28.46,0:06:34.79,Default,Fine,0000,0000,0000,,They've been so worried about you \Nand Rune that they couldn't sleep.
+Dialogue: 0,0:06:35.11,0:06:38.40,Default,Yuke,0000,0000,0000,,I thought it had been\Nhalf a day at most...
+Dialogue: 0,0:06:38.40,0:06:40.46,Default,Niberune,0000,0000,0000,,Yeah. What's going on?
+Dialogue: 0,0:06:40.72,0:06:41.70,Default,Silk,0000,0000,0000,,Half a day?
+Dialogue: 0,0:06:41.70,0:06:42.96,Default,Marina,0000,0000,0000,,It was two weeks!
+Dialogue: 0,0:06:43.25,0:06:47.09,Default,Yuke,0000,0000,0000,,So was time itself distorted \Nin Achromatic Darkness?
+Dialogue: 0,0:06:47.09,0:06:52.75,Default,Yuke,0000,0000,0000,,That's right. Simon crossed hundreds \Nor even thousands of years, too.
+Dialogue: 0,0:06:52.75,0:06:56.97,Default,Yuke,0000,0000,0000,,Does that mean... a thousand years \Ncould have gone by just as easily?
+Dialogue: 0,0:06:57.34,0:06:58.55,Default,Yuke,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:07:00.41,0:07:01.26,Default,Marina,0000,0000,0000,,Yeah...
+Dialogue: 0,0:07:02.21,0:07:06.86,Default,Silk,0000,0000,0000,,But still... I'm so, so relieved \Nthat you're all right.
+Dialogue: 0,0:07:08.42,0:07:10.86,Default,Yuke,0000,0000,0000,,Sorry I made you two worry.
+Dialogue: 0,0:07:12.09,0:07:13.93,Default,Silk,0000,0000,0000,,You weren't scared, were you?
+Dialogue: 0,0:07:13.93,0:07:17.43,Default,Niberune,0000,0000,0000,,I was okay because I had Yuke.
+Dialogue: 0,0:07:17.43,0:07:18.62,Default,Silk,0000,0000,0000,,That's true.
+Dialogue: 0,0:07:19.20,0:07:21.71,Default,Yuke,0000,0000,0000,,Thank you, Fina.
+Dialogue: 0,0:07:21.71,0:07:22.62,Default,Fina,0000,0000,0000,,Not at all.
+Dialogue: 0,0:07:23.11,0:07:25.88,Default,Yuke,0000,0000,0000,,So, um... where are Rain and Nene?
+Dialogue: 0,0:07:27.12,0:07:30.36,Default,Marina,0000,0000,0000,,Rune, you must be tired. Come rest inside.
+Dialogue: 0,0:07:30.36,0:07:31.38,Default,Niberune,0000,0000,0000,,O-Okay.
+Dialogue: 0,0:07:31.75,0:07:33.89,Default,Fina,0000,0000,0000,,I'll arrange some snacks for you.
+Dialogue: 0,0:07:33.89,0:07:36.63,Default,Marina,0000,0000,0000,,Oh, yeah! Let's make pancakes!
+Dialogue: 0,0:07:36.97,0:07:38.19,Default,Niberune,0000,0000,0000,,Yay!
+Dialogue: 0,0:07:38.19,0:07:39.93,Default,Yuke,0000,0000,0000,,Did something happen?
+Dialogue: 0,0:07:39.93,0:07:43.15,Default,Silk,0000,0000,0000,,Actually... Rain's been gone for two days.
+Dialogue: 0,0:07:43.15,0:07:44.02,Default,Yuke,0000,0000,0000,,What?!
+Dialogue: 0,0:07:44.02,0:07:46.90,Default,Silk,0000,0000,0000,,And we just received this.
+Dialogue: 0,0:07:47.95,0:07:49.74,Default,Yuke,0000,0000,0000,,It's Rain's handwriting.
+Dialogue: 0,0:07:49.74,0:07:52.71,Default,Yuke,0000,0000,0000,,"I might be able to find out where Yuke is.
+Dialogue: 0,0:07:52.71,0:07:55.91,Default,Yuke,0000,0000,0000,,I'm going away for a while. Don't worry."
+Dialogue: 0,0:07:56.38,0:07:57.76,Default,Yuke,0000,0000,0000,,Who delivered this?
+Dialogue: 0,0:07:57.76,0:08:00.67,Default,Silk,0000,0000,0000,,Someone claiming to be a \Nmessenger from Bran Crowder.
+Dialogue: 0,0:08:00.67,0:08:01.91,Default,Yuke,0000,0000,0000,,That guy?!
+Dialogue: 0,0:08:02.27,0:08:04.11,Default,Silk,0000,0000,0000,,They said Rain won't be coming back,
+Dialogue: 0,0:08:04.11,0:08:08.96,Default,Silk,0000,0000,0000,,and if we want to talk to her, we should go \Nto Mastoma's mansion in the center of Duna.
+Dialogue: 0,0:08:08.96,0:08:11.21,Default,Silk,0000,0000,0000,,We didn't know what to do.
+Dialogue: 0,0:08:11.92,0:08:15.43,Default,Yuke,0000,0000,0000,,You've really been working \Nhard while I was away.
+Dialogue: 0,0:08:15.43,0:08:16.74,Default,Yuke,0000,0000,0000,,Thanks.
+Dialogue: 0,0:08:16.74,0:08:20.18,Default,Yuke,0000,0000,0000,,As the leader of Clover, I'll take over now.
+Dialogue: 0,0:08:20.53,0:08:22.03,Default,Silk,0000,0000,0000,,Mr. Feldio...
+Dialogue: 0,0:08:22.03,0:08:24.56,Default,Yuke,0000,0000,0000,,I'm going to go get Rain.
+Dialogue: 0,0:08:24.56,0:08:28.44,Default,Silk,0000,0000,0000,,But aren't you tired? \NMaybe you should rest a bit first...
+Dialogue: 0,0:08:28.80,0:08:32.95,Default,Yuke,0000,0000,0000,,I'll get plenty of rest \Nafter I bring Rain home.
+Dialogue: 0,0:08:33.30,0:08:37.75,Default,Silk,0000,0000,0000,,All right. Nene has gone \Non ahead to scout the area.
+Dialogue: 0,0:08:37.75,0:08:39.45,Default,Silk,0000,0000,0000,,Meet her there.
+Dialogue: 0,0:08:39.84,0:08:42.96,Default,Yuke,0000,0000,0000,,Okay. I'll bring Rain back. \NYou can count on it.
+Dialogue: 0,0:08:43.28,0:08:44.46,Default,Yuke,0000,0000,0000,,Be back soon!
+Dialogue: 0,0:08:44.80,0:08:47.06,Default,Silk,0000,0000,0000,,Please be careful.
+Dialogue: 0,0:08:52.53,0:08:54.72,Default,Nene,0000,0000,0000,,If you're planning to break in, I'll help.
+Dialogue: 0,0:08:54.99,0:08:55.81,Default,Yuke,0000,0000,0000,,Nene!
+Dialogue: 0,0:08:55.81,0:08:59.47,Default,Nene,0000,0000,0000,,I'm so happy to see you again after two weeks,\N I'd like to just leap at you,
+Dialogue: 0,0:08:59.47,0:09:02.20,Default,Nene,0000,0000,0000,,but I'll save it for my Nene time.
+Dialogue: 0,0:09:02.20,0:09:03.35,Default,Yuke,0000,0000,0000,,Sure.
+Dialogue: 0,0:09:03.35,0:09:05.43,Default,Nene,0000,0000,0000,,I just said I'm putting it off.
+Dialogue: 0,0:09:05.43,0:09:07.23,Default,Nene,0000,0000,0000,,I'm doing my best to hold back here.
+Dialogue: 0,0:09:07.60,0:09:08.77,Default,Yuke,0000,0000,0000,,Sorry.
+Dialogue: 0,0:09:09.20,0:09:10.74,Default,Yuke,0000,0000,0000,,Where is it the least guarded?
+Dialogue: 0,0:09:10.74,0:09:13.02,Default,Nene,0000,0000,0000,,The guard's solid everywhere.
+Dialogue: 0,0:09:13.02,0:09:15.86,Default,Yuke,0000,0000,0000,,Then we'll just have to walk right in.
+Dialogue: 0,0:09:19.28,0:09:21.02,Default,Guard,0000,0000,0000,,Yuke Feldio?
+Dialogue: 0,0:09:22.05,0:09:24.87,Default,Guard,0000,0000,0000,,Have orders to let pass. This way.
+Dialogue: 0,0:09:25.21,0:09:26.00,Default,Yuke,0000,0000,0000,,Huh?
+Dialogue: 0,0:09:26.00,0:09:27.87,Default,Guard,0000,0000,0000,,You wait here.
+Dialogue: 0,0:09:28.71,0:09:31.19,Default,Yuke,0000,0000,0000,,All right. I'll be back.
+Dialogue: 0,0:09:31.19,0:09:32.63,Default,Nene,0000,0000,0000,,Be careful.
+Dialogue: 0,0:09:39.72,0:09:41.56,top,Yuke/Text,0000,0000,0000,,It's a pleasure to meet you.
+Dialogue: 0,0:09:41.56,0:09:45.98,top,Yuke/Text,0000,0000,0000,,I am Yuke Feldio of the A-rank\N party, Clover, from Welmelia.
+Dialogue: 0,0:09:45.98,0:09:47.35,Default,Mastoma,0000,0000,0000,,This is taking too long.
+Dialogue: 0,0:09:47.35,0:09:49.02,Default,Mastoma,0000,0000,0000,,Just speak Welmelian.
+Dialogue: 0,0:09:50.74,0:09:53.86,Default,Mastoma,0000,0000,0000,,How about you tell me why \Nyou're here, Yuke Feldio?
+Dialogue: 0,0:09:54.50,0:09:56.49,Default,Yuke,0000,0000,0000,,I'm here to take Rain back.
+Dialogue: 0,0:09:56.84,0:10:00.22,Default,Mastoma,0000,0000,0000,,You disrespect the Second \NPrince of Salmutaria.
+Dialogue: 0,0:10:00.22,0:10:02.99,Default,Mastoma,0000,0000,0000,,You make it sound as if I \Nstole something from you.
+Dialogue: 0,0:10:02.99,0:10:05.25,Default,Yuke,0000,0000,0000,,But, Your Highness, you took Rain—
+Dialogue: 0,0:10:05.25,0:10:08.75,Default,Mastoma,0000,0000,0000,,That woman came to me herself.
+Dialogue: 0,0:10:10.56,0:10:11.50,Default,Rain,0000,0000,0000,,Yuke?
+Dialogue: 0,0:10:14.14,0:10:15.13,Default,Yuke,0000,0000,0000,,Rain?
+Dialogue: 0,0:10:15.87,0:10:17.44,Default,Rain,0000,0000,0000,,Yuke!
+Dialogue: 0,0:10:17.44,0:10:18.26,Default,Mejarna,0000,0000,0000,,Go on.
+Dialogue: 0,0:10:20.64,0:10:21.51,Default,Rain,0000,0000,0000,,Yuke!
+Dialogue: 0,0:10:22.20,0:10:24.45,Default,Rain,0000,0000,0000,,You're back! You're back!
+Dialogue: 0,0:10:24.98,0:10:26.77,Default,Yuke,0000,0000,0000,,I'm back, Rain.
+Dialogue: 0,0:10:27.25,0:10:28.52,Default,Mastoma,0000,0000,0000,,Rhaenys.
+Dialogue: 0,0:10:29.74,0:10:31.45,Default,Mastoma,0000,0000,0000,,You've won our bet.
+Dialogue: 0,0:10:31.45,0:10:33.22,Default,Mastoma,0000,0000,0000,,You are an intrepid woman.
+Dialogue: 0,0:10:33.22,0:10:35.40,Default,Mastoma,0000,0000,0000,,I truly regret my failure to make you mine.
+Dialogue: 0,0:10:37.03,0:10:37.90,Default,Yuke,0000,0000,0000,,Bet?
+Dialogue: 0,0:10:38.21,0:10:43.20,Default,Mastoma,0000,0000,0000,,That woman put her very life \Non the line to challenge me.
+Dialogue: 0,0:10:43.20,0:10:46.91,Default,Mastoma,0000,0000,0000,,She said that if you were dead, \Nshe would be mine.
+Dialogue: 0,0:10:47.33,0:10:48.99,Default,Yuke,0000,0000,0000,,Rain, how could you do that?!
+Dialogue: 0,0:10:48.99,0:10:51.42,Default,Rain,0000,0000,0000,,Because I knew you'd be okay!
+Dialogue: 0,0:10:51.75,0:10:56.52,Default,Mastoma,0000,0000,0000,,So long as you're alive, \NI can't make her mine, anyway.
+Dialogue: 0,0:10:56.52,0:10:59.68,Default,Mastoma,0000,0000,0000,,That was a dirty trick, Warlock.
+Dialogue: 0,0:11:00.00,0:11:03.93,Default,Yuke,0000,0000,0000,,I heard it was important to Salmutarians.
+Dialogue: 0,0:11:04.65,0:11:05.93,Default,Mastoma,0000,0000,0000,,Very shrewd.
+Dialogue: 0,0:11:06.22,0:11:09.53,Default,Bran,0000,0000,0000,,What do you mean, you can't pay me?!
+Dialogue: 0,0:11:09.53,0:11:11.06,Default,Bran,0000,0000,0000,,Y-You!
+Dialogue: 0,0:11:11.37,0:11:14.07,Default,Bran,0000,0000,0000,,Yuke Feldio! Weren't you dead?!
+Dialogue: 0,0:11:14.07,0:11:16.82,Default,Yuke,0000,0000,0000,,Unfortunately for you, I'm alive and well.
+Dialogue: 0,0:11:17.08,0:11:20.32,Default,Mastoma,0000,0000,0000,,Bran, you deceived me.
+Dialogue: 0,0:11:20.32,0:11:22.20,Default,Bran,0000,0000,0000,,C-Certainly not!
+Dialogue: 0,0:11:22.20,0:11:26.33,Default,Mastoma,0000,0000,0000,,Rhaenys is the property of Yuke Feldio.
+Dialogue: 0,0:11:26.33,0:11:28.45,Default,Bran,0000,0000,0000,,But that's ridiculous!
+Dialogue: 0,0:11:28.45,0:11:31.60,Default,Mastoma,0000,0000,0000,,She told me so herself, so I looked into it.
+Dialogue: 0,0:11:31.60,0:11:36.12,Default,Mastoma,0000,0000,0000,,There are public records identifying \NRhaenys as Yuke Feldio's property.
+Dialogue: 0,0:11:36.56,0:11:38.96,Default,Rain,0000,0000,0000,,Yes. I belong to Yuke.
+Dialogue: 0,0:11:39.32,0:11:44.24,Default,Mastoma,0000,0000,0000,,On top of that, he is currently \Nan A-rank adventurer of Welmelia,
+Dialogue: 0,0:11:44.24,0:11:46.47,Default,Mastoma,0000,0000,0000,,and he bears the title of hero.
+Dialogue: 0,0:11:46.47,0:11:48.47,Default,Bran,0000,0000,0000,,H-Hero?!
+Dialogue: 0,0:11:48.47,0:11:52.00,Default,Mastoma,0000,0000,0000,,Which means it is no \Nexaggeration to say he is
+Dialogue: 0,0:11:52.00,0:11:55.84,Default,Marina,0000,0000,0000,,the personal property of \NKing Vincent V of Welmelia.
+Dialogue: 0,0:11:55.84,0:11:59.68,Default,Mastoma,0000,0000,0000,,You falsely declared property of \NWelmelia's king to be your own
+Dialogue: 0,0:11:59.68,0:12:02.89,Default,Mastoma,0000,0000,0000,,and attempted to sell it \Nillegally to another nation.
+Dialogue: 0,0:12:04.33,0:12:08.12,Default,Mastoma,0000,0000,0000,,You will pay for the crime of humiliating me.
+Dialogue: 0,0:12:10.37,0:12:12.93,Default,Mastoma,0000,0000,0000,,Torture him and throw him out.
+Dialogue: 0,0:12:12.93,0:12:14.50,Default,Mastoma,0000,0000,0000,,He's interfering in our discussion.
+Dialogue: 0,0:12:14.50,0:12:15.30,Default,Guards,0000,0000,0000,,Yes, Your Highness.
+Dialogue: 0,0:12:16.00,0:12:21.13,Default,Bran,0000,0000,0000,,Y-Your Highness! I had no idea!\N I-It's the truth!
+Dialogue: 0,0:12:22.08,0:12:23.38,Default,Bran,0000,0000,0000,,Please spare me!
+Dialogue: 0,0:12:23.38,0:12:27.64,Default,Mastoma,0000,0000,0000,,As a member of Salmutaria's \Nroyal line, I cannot bow to you,
+Dialogue: 0,0:12:27.64,0:12:30.14,Default,Mastoma,0000,0000,0000,,but I do apologize, Yuke Feldio.
+Dialogue: 0,0:12:30.56,0:12:35.77,Default,Yuke,0000,0000,0000,,No, Your Highness. I appreciate your \Nconsideration for Rain's safety.
+Dialogue: 0,0:12:37.11,0:12:40.19,Default,Mastoma,0000,0000,0000,,You are blessed with a good husband, Rhaenys.
+Dialogue: 0,0:12:40.19,0:12:41.15,Default,Rain,0000,0000,0000,,Yes.
+Dialogue: 0,0:12:41.48,0:12:43.83,Default,Mastoma,0000,0000,0000,,Still, what a dilemma.
+Dialogue: 0,0:12:43.83,0:12:44.91,Default,Yuke,0000,0000,0000,,What dilemma?
+Dialogue: 0,0:12:45.20,0:12:48.80,Default,Rain,0000,0000,0000,,I'm sure Yuke would be happy to help.
+Dialogue: 0,0:12:50.02,0:12:53.66,Default,Mastoma,0000,0000,0000,,I would like to conquer a dungeon.
+Dialogue: 0,0:12:53.97,0:12:55.53,Default,Yuke,0000,0000,0000,,A dungeon?
+Dialogue: 0,0:12:55.53,0:12:59.42,Default,Mastoma,0000,0000,0000,,The battle for succession in \NSalmutaria has intensified.
+Dialogue: 0,0:12:59.42,0:13:04.49,Default,Mastoma,0000,0000,0000,,If I am to become king, I must demonstrate \Nmy skills in a visible manner.
+Dialogue: 0,0:13:04.49,0:13:05.54,Default,Yuke,0000,0000,0000,,Uh-huh...
+Dialogue: 0,0:13:05.54,0:13:09.68,Default,Mastoma,0000,0000,0000,,I'm sure you've heard that there \Nare no dungeons in Salmutaria, yes?
+Dialogue: 0,0:13:10.11,0:13:12.68,Default,Yuke,0000,0000,0000,,I've heard that it's a very stable place.
+Dialogue: 0,0:13:13.01,0:13:17.00,Default,Mastoma,0000,0000,0000,,Outsiders are told that there \Nare no dungeons in Salmutaria,
+Dialogue: 0,0:13:17.00,0:13:19.06,Default,Mastoma,0000,0000,0000,,but that's a lie.
+Dialogue: 0,0:13:19.75,0:13:20.44,Default,Yuke,0000,0000,0000,,Sorry?
+Dialogue: 0,0:13:20.93,0:13:22.90,Default,Mastoma,0000,0000,0000,,I said it's a lie.
+Dialogue: 0,0:13:22.90,0:13:25.52,Default,Mastoma,0000,0000,0000,,There is a dungeon in Salmutaria.
+Dialogue: 0,0:13:25.52,0:13:27.07,Default,Mastoma,0000,0000,0000,,My ancestors shrouded it in secrecy.
+Dialogue: 0,0:13:27.07,0:13:32.99,Default,Yuke,0000,0000,0000,,Your Highness, if it's that important, \NI'll pretend I never heard a—
+Dialogue: 0,0:13:32.99,0:13:37.58,Default,Mastoma,0000,0000,0000,,My plan is to conquer the dungeon and \Nclaim it as a personal achievement.
+Dialogue: 0,0:13:38.15,0:13:39.71,Default,Yuke,0000,0000,0000,,Welp, I heard it.
+Dialogue: 0,0:13:40.44,0:13:44.34,Default,Mastoma,0000,0000,0000,,However, there are no true \Nadventurers in my country.
+Dialogue: 0,0:13:45.17,0:13:47.17,Default,Yuke,0000,0000,0000,,So you wanted Rain to help?
+Dialogue: 0,0:13:47.17,0:13:50.10,Default,Yuke,0000,0000,0000,,You needed her as an adventurer?
+Dialogue: 0,0:13:51.28,0:13:53.44,Default,Mastoma,0000,0000,0000,,The dungeon has gone \Nunsupervised for a long time.
+Dialogue: 0,0:13:53.44,0:13:55.30,Default,Mastoma,0000,0000,0000,,It was simply kept a secret.
+Dialogue: 0,0:13:55.30,0:13:57.01,Default,Mastoma,0000,0000,0000,,I don't know the reason,
+Dialogue: 0,0:13:57.01,0:14:01.73,Default,Mastoma,0000,0000,0000,,but I suspect there's something in it with a\Nconnection to the Salmutarian royal blood.
+Dialogue: 0,0:14:02.31,0:14:06.49,Default,Mastoma,0000,0000,0000,,Such as, perhaps, the \NScepter of True Kingship.
+Dialogue: 0,0:14:06.80,0:14:08.36,Default,Yuke,0000,0000,0000,,The Scepter of True Kingship?
+Dialogue: 0,0:14:08.36,0:14:12.12,Default,Mastoma,0000,0000,0000,,In my country, royal succession is \Ndetermined by one's achievements.
+Dialogue: 0,0:14:12.48,0:14:14.90,Default,Mastoma,0000,0000,0000,,But around a dozen generations ago,
+Dialogue: 0,0:14:14.90,0:14:19.37,Default,Mastoma,0000,0000,0000,,it was recorded that the Scepter \Nof True Kingship decided it.
+Dialogue: 0,0:14:19.37,0:14:22.50,Default,Mastoma,0000,0000,0000,,The dungeon was concealed \Naround the same time.
+Dialogue: 0,0:14:25.34,0:14:27.22,Default,Mastoma,0000,0000,0000,,Call this a part of my apology.
+Dialogue: 0,0:14:27.22,0:14:30.39,Default,Mastoma,0000,0000,0000,,I needed to explain to you \Nwhy I wanted Rhaenys.
+Dialogue: 0,0:14:31.43,0:14:34.14,Default,Rain,0000,0000,0000,,Why us, Your Highness?
+Dialogue: 0,0:14:34.45,0:14:38.23,Default,Mastoma,0000,0000,0000,,I heard Clover was one of Welmelia's \Nmost accomplished parties.
+Dialogue: 0,0:14:38.23,0:14:42.75,Default,Mastoma,0000,0000,0000,,Also, that Bran fool said you'd be \Na useful asset in many situations.
+Dialogue: 0,0:14:42.75,0:14:43.97,Default,Rain,0000,0000,0000,,That's not what I mean.
+Dialogue: 0,0:14:44.52,0:14:48.75,Default,Rain,0000,0000,0000,,Even if you had us on your side,\N there would be no trust between us.
+Dialogue: 0,0:14:48.75,0:14:49.78,Default,Rain,0000,0000,0000,,So why?
+Dialogue: 0,0:14:50.08,0:14:53.28,Default,Mastoma,0000,0000,0000,,You girls have dedicated \Nyourselves to this Warlock, haven't you?
+Dialogue: 0,0:14:53.28,0:14:56.54,Default,Rain,0000,0000,0000,,That's because we like Yuke.
+Dialogue: 0,0:14:58.66,0:15:05.04,Default,Mejarna,0000,0000,0000,,Darling, Welmelian women have their own \Nwill and rights, just like their husbands.
+Dialogue: 0,0:15:05.04,0:15:07.66,Default,Mastoma,0000,0000,0000,,Mejarna! Why didn't you tell me that sooner?
+Dialogue: 0,0:15:07.66,0:15:10.43,Default,Mejarna,0000,0000,0000,,I explained it many times.
+Dialogue: 0,0:15:10.43,0:15:13.01,Default,Mejarna,0000,0000,0000,,If you want to reform your country,
+Dialogue: 0,0:15:13.01,0:15:15.93,Default,Mejarna,0000,0000,0000,,you ought to listen to your wife more.
+Dialogue: 0,0:15:19.73,0:15:23.06,Default,Mastoma,0000,0000,0000,,Hmph! You won't be laughing \Nfor long, I promise you!
+Dialogue: 0,0:15:23.42,0:15:25.07,Default,Mastoma,0000,0000,0000,,You'll feel the same soon enough.
+Dialogue: 0,0:15:25.49,0:15:27.21,Default,Yuke,0000,0000,0000,,R-Right...
+Dialogue: 0,0:15:29.28,0:15:31.82,Default,Nene,0000,0000,0000,,I'll head back first and inform the others!
+Dialogue: 0,0:15:31.82,0:15:33.07,Default,Yuke,0000,0000,0000,,Thanks! I appreciate it!
+Dialogue: 0,0:15:35.65,0:15:37.13,Default,Rain,0000,0000,0000,,What should we do?
+Dialogue: 0,0:15:37.13,0:15:38.62,Default,Yuke,0000,0000,0000,,That's a good question.
+Dialogue: 0,0:15:39.20,0:15:40.96,Default,Yuke,0000,0000,0000,,Let's talk to the others.
+Dialogue: 0,0:15:40.96,0:15:42.14,Default,Rain,0000,0000,0000,,Yeah.
+Dialogue: 0,0:15:43.99,0:15:45.82,Default,Rain,0000,0000,0000,,I'm sorry I worried you.
+Dialogue: 0,0:15:45.82,0:15:48.16,Default,Yuke,0000,0000,0000,,No, I'm the one who's sorry.
+Dialogue: 0,0:15:48.16,0:15:51.13,Default,Yuke,0000,0000,0000,,I never would've guessed \Nit had been two weeks.
+Dialogue: 0,0:15:51.43,0:15:54.89,Default,Rain,0000,0000,0000,,That's why I went to see the prince \Nand borrow his Seeker's Compass.
+Dialogue: 0,0:15:55.33,0:15:57.80,Default,Rain,0000,0000,0000,,I knew you were alive,
+Dialogue: 0,0:15:57.80,0:16:02.22,Default,Rain,0000,0000,0000,,but I thought maybe you \Ncouldn't find the exit.
+Dialogue: 0,0:16:02.22,0:16:07.90,Default,Rain,0000,0000,0000,,So I was hoping I could share the \Ndirection it indicated with you somehow.
+Dialogue: 0,0:16:10.15,0:16:11.53,flashback italics,Rain,0000,0000,0000,,Yuke... Yuke!
+Dialogue: 0,0:16:12.15,0:16:14.39,Default,Yuke,0000,0000,0000,,That light... The voice!
+Dialogue: 0,0:16:14.39,0:16:17.03,Default,Yuke,0000,0000,0000,,So that was you guiding me, huh?
+Dialogue: 0,0:16:17.92,0:16:20.13,Default,Yuke,0000,0000,0000,,You really saved me, Rain.
+Dialogue: 0,0:16:20.13,0:16:22.64,Default,Yuke,0000,0000,0000,,You're what led me back home.
+Dialogue: 0,0:16:22.64,0:16:23.79,Default,Yuke,0000,0000,0000,,Thanks.
+Dialogue: 0,0:16:23.79,0:16:26.07,Default,Rain,0000,0000,0000,,I had faith in you.
+Dialogue: 0,0:16:26.07,0:16:29.91,Default,Rain,0000,0000,0000,,And since the prince agreed to my bet,
+Dialogue: 0,0:16:29.91,0:16:33.05,Default,Rain,0000,0000,0000,,I think he's a bit different \Nfrom other Salmutarians.
+Dialogue: 0,0:16:33.54,0:16:34.76,Default,Yuke,0000,0000,0000,,Seems so.
+Dialogue: 0,0:16:34.76,0:16:36.46,Default,Rain,0000,0000,0000,,Yeah, which is why...
+Dialogue: 0,0:16:36.46,0:16:37.76,Default,Yuke,0000,0000,0000,,I know.
+Dialogue: 0,0:16:37.76,0:16:40.42,Default,Yuke,0000,0000,0000,,Let's try to figure out if \Nthere's anything we can do.
+Dialogue: 0,0:16:40.42,0:16:41.10,Default,Rain,0000,0000,0000,,Yeah.
+Dialogue: 0,0:16:42.71,0:16:43.56,Default,Yuke,0000,0000,0000,,Ow!
+Dialogue: 0,0:16:45.56,0:16:47.60,Default,Maniella,0000,0000,0000,,Don't make me worry like that!
+Dialogue: 0,0:16:47.60,0:16:49.32,Default,Yuke,0000,0000,0000,,S-Sorry...
+Dialogue: 0,0:16:49.70,0:16:53.20,Default,Bodeman,0000,0000,0000,,I'm glad Rain is safely back with us, too.
+Dialogue: 0,0:16:53.20,0:16:55.07,Default,Bodeman,0000,0000,0000,,Now our problems won't grow even bigger.
+Dialogue: 0,0:16:55.44,0:16:57.95,Default,Niberune,0000,0000,0000,,I'm so glad you're okay, Rain!
+Dialogue: 0,0:16:58.32,0:17:00.20,Default,Rain,0000,0000,0000,,I'm glad you're okay, too.
+Dialogue: 0,0:17:00.79,0:17:02.48,Default,Bedibore,0000,0000,0000,,It's good to have you back.
+Dialogue: 0,0:17:02.48,0:17:06.72,Default,Bedibore,0000,0000,0000,,I'd like to hear everything that \Nhappened, but you should rest first.
+Dialogue: 0,0:17:06.72,0:17:07.46,Default,Yuke,0000,0000,0000,,I will.
+Dialogue: 0,0:17:07.46,0:17:09.87,Default,Bedibore,0000,0000,0000,,Good work conquering the dungeon,
+Dialogue: 0,0:17:09.87,0:17:11.98,Default,Bedibore,0000,0000,0000,,Hero Yuke Feldio.
+Dialogue: 0,0:17:11.98,0:17:15.22,Default,Yuke,0000,0000,0000,,I'll be returning that \Nheavy label soon enough.
+Dialogue: 0,0:17:15.22,0:17:19.22,Default,Yuke,0000,0000,0000,,The culling—Glad Shi-im—is entirely gone.
+Dialogue: 0,0:17:19.22,0:17:21.42,Default,Yuke,0000,0000,0000,,I'll put a log together right away.
+Dialogue: 0,0:17:23.06,0:17:28.16,Default,Bedibore,0000,0000,0000,,Members of Clover, it seems your \Nleader is a bit of a workaholic.
+Dialogue: 0,0:17:28.16,0:17:28.73,Default,Yuke,0000,0000,0000,,Huh?!
+Dialogue: 0,0:17:29.05,0:17:32.47,Default,Bodeman,0000,0000,0000,,Make sure he rests until \Nthe time of the debriefing.
+Dialogue: 0,0:17:32.47,0:17:34.64,Default,Maniella,0000,0000,0000,,If anything comes up, let the guild know.
+Dialogue: 0,0:17:34.64,0:17:37.74,Default,Maniella,0000,0000,0000,,Don't let this idiot do more \Nthan he needs to until then.
+Dialogue: 0,0:17:38.08,0:17:39.36,Default,Silk,0000,0000,0000,,You can count on us.
+Dialogue: 0,0:17:39.36,0:17:40.81,Default,Marina,0000,0000,0000,,We'll force him if we must!
+Dialogue: 0,0:17:41.43,0:17:43.50,Default,Nene,0000,0000,0000,,I swear it on Mamar's name!
+Dialogue: 0,0:17:44.01,0:17:45.35,Default,Niberune,0000,0000,0000,,I'll watch him, too!
+Dialogue: 0,0:17:45.35,0:17:46.09,Default,Yuke,0000,0000,0000,,Hey...
+Dialogue: 0,0:17:46.09,0:17:47.90,Default,Fina,0000,0000,0000,,I'll assist them, as well.
+Dialogue: 0,0:17:47.90,0:17:49.13,Default,Yuke,0000,0000,0000,,Not you, too!
+Dialogue: 0,0:17:50.30,0:17:51.88,Default,Bedibore,0000,0000,0000,,I'll be taking my leave, then.
+Dialogue: 0,0:17:52.26,0:17:55.38,Default,Bedibore,0000,0000,0000,,I'll inform you of the date and \Ntime of our debriefing later.
+Dialogue: 0,0:17:55.90,0:17:58.26,Default,Maniella,0000,0000,0000,,You will rest. Got that?
+Dialogue: 0,0:17:58.26,0:18:01.10,Default,Yuke,0000,0000,0000,,Y-Yes, ma'am...
+Dialogue: 0,0:18:01.83,0:18:03.77,Default,Yuke,0000,0000,0000,,Thanks for the meal.
+Dialogue: 0,0:18:03.77,0:18:08.33,Default,Fina,0000,0000,0000,,I wouldn't call it a party, \Nbut I hope it filled you up.
+Dialogue: 0,0:18:08.33,0:18:11.15,Default,Yuke,0000,0000,0000,,It did. Thank you, Fina.
+Dialogue: 0,0:18:11.60,0:18:15.40,Default,Fina,0000,0000,0000,,We'll have a party next time, okay?
+Dialogue: 0,0:18:15.77,0:18:18.42,Default,Silk,0000,0000,0000,,Have you calmed down a bit, Mr. Feldio?
+Dialogue: 0,0:18:18.42,0:18:22.51,Default,Yuke,0000,0000,0000,,Yeah. Sorry again for worrying all of you.
+Dialogue: 0,0:18:22.51,0:18:23.84,Default,Niberune,0000,0000,0000,,I'm sorry.
+Dialogue: 0,0:18:23.84,0:18:24.91,Default,Silk,0000,0000,0000,,It's all right.
+Dialogue: 0,0:18:25.27,0:18:27.91,Default,Rain,0000,0000,0000,,Welcome back, Yuke, Rune.
+Dialogue: 0,0:18:27.91,0:18:29.45,Default,Nene,0000,0000,0000,,Welcome back!
+Dialogue: 0,0:18:30.78,0:18:34.05,Default,Silk,0000,0000,0000,,Well, Rune, it's time for you to go to bed.
+Dialogue: 0,0:18:34.05,0:18:36.29,Default,Niberune,0000,0000,0000,,What? I'm not tired yet!
+Dialogue: 0,0:18:36.29,0:18:40.14,Default,Silk,0000,0000,0000,,Too bad. Nene, see her to her room.
+Dialogue: 0,0:18:40.14,0:18:40.93,Default,Nene,0000,0000,0000,,Got it!
+Dialogue: 0,0:18:41.55,0:18:42.90,Default,Nene,0000,0000,0000,,Let's go.
+Dialogue: 0,0:18:44.26,0:18:47.18,Default,Silk,0000,0000,0000,,Marina, you take Mr. Feldio \Nto the hot spring.
+Dialogue: 0,0:18:47.18,0:18:49.01,Default,Yuke,0000,0000,0000,,No, no! I can go by myself!
+Dialogue: 0,0:18:49.01,0:18:51.33,Default,Silk,0000,0000,0000,,Watch him to make sure he doesn't work.
+Dialogue: 0,0:18:51.33,0:18:52.56,Default,Marina,0000,0000,0000,,Okay!
+Dialogue: 0,0:18:52.56,0:18:53.68,Default,Marina,0000,0000,0000,,Well, let's go!
+Dialogue: 0,0:18:53.68,0:18:56.44,Default,Yuke,0000,0000,0000,,Hey! Quit pulling!
+Dialogue: 0,0:18:56.44,0:18:57.92,Default,Rain,0000,0000,0000,,I'll go with—
+Dialogue: 0,0:18:59.35,0:19:03.04,Default,Silk,0000,0000,0000,,Rain, I still need to lecture \Nyou for acting on your own,
+Dialogue: 0,0:19:03.04,0:19:07.34,Default,Silk,0000,0000,0000,,even if it was because you \Nwere worried about Mr. Feldio.
+Dialogue: 0,0:19:13.23,0:19:15.32,Default,Yuke,0000,0000,0000,,Um... Marina?
+Dialogue: 0,0:19:15.32,0:19:16.26,Default,Marina,0000,0000,0000,,Yes?
+Dialogue: 0,0:19:16.26,0:19:18.55,Default,Yuke,0000,0000,0000,,What... is going on here?
+Dialogue: 0,0:19:18.55,0:19:20.77,Default,Marina,0000,0000,0000,,I'm keeping an eye on you.
+Dialogue: 0,0:19:20.77,0:19:22.93,Default,Yuke,0000,0000,0000,,I-I told you I'd be fine!
+Dialogue: 0,0:19:22.93,0:19:25.06,Default,Marina,0000,0000,0000,,Well, I was really worried, you know.
+Dialogue: 0,0:19:25.06,0:19:26.27,Default,Yuke,0000,0000,0000,,I know that...
+Dialogue: 0,0:19:26.27,0:19:29.44,Default,Yuke,0000,0000,0000,,But could you, you know, \Nmove away a little bit now?
+Dialogue: 0,0:19:29.44,0:19:30.06,Default,Marina,0000,0000,0000,,Nope.
+Dialogue: 0,0:19:31.01,0:19:33.91,Default,Marina,0000,0000,0000,,You have two weeks of attention to make up for.
+Dialogue: 0,0:19:35.05,0:19:36.99,Default,Marina,0000,0000,0000,,Hey! You gave up!
+Dialogue: 0,0:19:36.99,0:19:41.20,Default,Marina,0000,0000,0000,,I'm the one giving you all the attention!\N You're not giving me any!
+Dialogue: 0,0:19:41.51,0:19:44.13,Default,Yuke,0000,0000,0000,,All right, Princess, what is your demand?
+Dialogue: 0,0:19:44.13,0:19:46.10,Default,Marina,0000,0000,0000,,Well, when you put it that way...
+Dialogue: 0,0:19:46.10,0:19:48.45,Default,Yuke,0000,0000,0000,,Ask for anything. I worried you, after all.
+Dialogue: 0,0:19:48.77,0:19:51.56,Default,Marina,0000,0000,0000,,I can't come up with something \Non the spot, though.
+Dialogue: 0,0:19:51.56,0:19:55.26,Default,Marina,0000,0000,0000,,Um... I can really ask for anything?
+Dialogue: 0,0:19:55.26,0:19:57.21,Default,Yuke,0000,0000,0000,,Anything I can do, at least.
+Dialogue: 0,0:19:57.57,0:20:01.43,Default,Marina,0000,0000,0000,,Okay, then... I'm gonna ask now. Ready?
+Dialogue: 0,0:20:01.43,0:20:02.37,Default,Yuke,0000,0000,0000,,Sure.
+Dialogue: 0,0:20:02.37,0:20:03.76,Default,Marina,0000,0000,0000,,Are you really sure?
+Dialogue: 0,0:20:03.76,0:20:05.47,Default,Yuke,0000,0000,0000,,Trust me.
+Dialogue: 0,0:20:11.28,0:20:13.57,Default,Yuke,0000,0000,0000,,Wh-What?! That's...
+Dialogue: 0,0:20:13.57,0:20:15.58,Default,Marina,0000,0000,0000,,You said I could ask anything!
+Dialogue: 0,0:20:15.58,0:20:16.73,Default,Yuke,0000,0000,0000,,I did, but...
+Dialogue: 0,0:20:16.73,0:20:20.24,Default,Yuke,0000,0000,0000,,Okay, fine! That's what you want, right?!
+Dialogue: 0,0:20:20.24,0:20:21.74,Default,Marina,0000,0000,0000,,Really? You'll do it?
+Dialogue: 0,0:20:21.74,0:20:23.85,Default,Yuke,0000,0000,0000,,A leader keeps his promises!
+Dialogue: 0,0:20:23.85,0:20:26.90,Default,Marina,0000,0000,0000,,Yay! I can't wait!
+Dialogue: 0,0:20:29.62,0:20:30.70,Default,Marina,0000,0000,0000,,Rune?!
+Dialogue: 0,0:20:30.70,0:20:33.05,Default,Niberune,0000,0000,0000,,No fair for you to get him all to yourself!
+Dialogue: 0,0:20:33.05,0:20:34.87,Default,Niberune,0000,0000,0000,,I'm gonna bathe with him, too!
+Dialogue: 0,0:20:34.87,0:20:38.68,Default,Nene,0000,0000,0000,,Hey! Rune, we told you it was your bedtime!
+Dialogue: 0,0:20:38.68,0:20:40.85,Default,Niberune,0000,0000,0000,,Get in with us, Nene!
+Dialogue: 0,0:20:40.85,0:20:41.38,Default,Nene,0000,0000,0000,,Wha—
+Dialogue: 0,0:20:41.38,0:20:43.88,Default,Marina,0000,0000,0000,,Yeah, jump in! Get the others, too!
+Dialogue: 0,0:20:45.20,0:20:46.39,Default,Nene,0000,0000,0000,,Got it!
+Dialogue: 0,0:20:51.39,0:20:53.64,Default,Marina,0000,0000,0000,,Doesn't this feel great, Yuke?
+Dialogue: 0,0:20:53.64,0:20:55.27,Default,Rain,0000,0000,0000,,Doesn't it, Yuke?
+Dialogue: 0,0:20:55.27,0:20:57.77,Default,Silk,0000,0000,0000,,It's relaxing, isn't it, Mr. Feldio?
+Dialogue: 0,0:20:57.77,0:21:01.40,Default,Nene,0000,0000,0000,,Having a bath with everyone \Nis pretty nice, huh, Yuke?
+Dialogue: 0,0:21:01.68,0:21:05.81,Default,Niberune,0000,0000,0000,,Hey, you're bright red! Are you okay?
+Dialogue: 0,0:21:05.81,0:21:07.23,Default,Niberune,0000,0000,0000,,Did you overheat?
+Dialogue: 0,0:21:09.11,0:21:11.30,Default,Silk,0000,0000,0000,,Wow, he really is red!
+Dialogue: 0,0:21:11.30,0:21:12.78,Default,Marina,0000,0000,0000,,He sure is!
+Dialogue: 0,0:22:44.92,0:22:49.93,sign_generic,Title,0000,0000,0000,,{\pos(320,145)\b1\c&H2B19DC&\bord1.5\3c&HF5F5F5&\fs25}The Seven-Leaf Clover
+Dialogue: 0,0:22:46.05,0:22:48.84,italics,Camerat,0000,0000,0000,,Next time, "The Seven-Leaf Clover."
+
+ 
